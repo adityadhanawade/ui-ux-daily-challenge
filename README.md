@@ -31,19 +31,28 @@ years is the honest, defensible claim.
 
 ## How to log a day's work
 
-1. Design the prompt for today (check `SCHEDULE.csv` for the row matching today's date).
+The schedule is **living, not fixed** — `SCHEDULE.csv` dates always reflect the real,
+current plan, not a calendar set in stone back in August 2026. Miss a day (or several)
+and every date after it automatically shifts forward — you never fall "behind a fixed
+calendar," you just continue from wherever you actually are.
+
+1. Design today's prompt (whatever the next unfinished row in `SCHEDULE.csv` is — ignore
+   its listed date if you're catching up, the day number is what matters).
 2. Export a PNG/JPG of the final screen(s) into `work/<year>/week-<NN>/day-<NNN>-<slug>.png`.
-3. Add one row to [`PROGRESS.md`](PROGRESS.md) with the date, prompt, a **one-sentence
-   rationale** (the key decision you made and why — not a description of what's on screen),
-   the thumbnail, and a link to the live Figma file.
-4. Commit and push:
+3. Run:
+   ```bash
+   python tools/complete_day.py <day_number> "<one-sentence rationale>" "work/<png path>" "<figma link>"
+   ```
+   This appends the entry to `PROGRESS.md` with **today's real date**, and reschedules
+   every remaining day in `SCHEDULE.csv` to flow forward from today — so a missed day
+   never needs manual date-fixing.
+4. Commit and push, same day:
    ```bash
    git add .
    git commit -m "Day 042: pricing table for a fintech app"
    git push
    ```
-   Commit **on the day you complete the work** — the commit graph is only credible if the
-   dates are real.
+5. The script prints the next scheduled prompt — that's tomorrow's task.
 
 **Keep Figma share links set to "anyone with the link can view"** — this is your backup.
 If a Figma file ever gets deleted or access changes, the exported PNGs in `work/` still

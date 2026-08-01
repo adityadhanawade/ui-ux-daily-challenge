@@ -2,18 +2,12 @@
 
 Add one row per completed day, in order. Keep dates real — this table is the proof.
 
+Rows are appended automatically by `tools/complete_day.py` — don't hand-edit the table
+below unless you're fixing a mistake.
+
 | Day | Date | Phase | Prompt | Rationale | Thumbnail | Figma Link |
 |---|---|---|---|---|---|---|
-| 1 | | 1 - Fundamentals | Sign up screen | | | |
-
-<!--
-Row template — copy this line and fill it in each day you complete a design:
-| DAY# | YYYY-MM-DD | PHASE | PROMPT | one-sentence key decision + why | ![thumb](work/YEAR/week-NN/day-NNN-slug.png) | [Figma](https://figma.com/...) |
-
-Rationale examples (keep it to ONE sentence, focus on a decision + reason, not a description):
-  "Put the CTA above the fold and cut form fields from 6 to 3 to reduce drop-off."
-  "Used a bottom sheet instead of a modal so the flow feels native on mobile."
--->
+<!-- COMPLETE_DAY_INSERT_MARKER -->
 
 ## Redo log
 
