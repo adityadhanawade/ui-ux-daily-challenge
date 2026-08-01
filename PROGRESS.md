@@ -7,6 +7,7 @@ below unless you're fixing a mistake.
 
 | Day | Date | Phase | Prompt | Rationale | Thumbnail | Figma Link |
 |---|---|---|---|---|---|---|
+| 1 | 2026-08-01 | 1 - Fundamentals | Sign up screen | Made the Sign Up button full-width so it's the clear next action | ![thumb](work/2026/week-01/day-001-signup-screen.png) | [Figma](https://www.figma.com/design/c04LYgpPDgWmMRb97pS3hR/UI-Challenge---Day-001---Sign-up-screen?m=auto&t=sJk1CmEhvYetOhJJ-1) |
 <!-- COMPLETE_DAY_INSERT_MARKER -->
 
 ## Redo log
