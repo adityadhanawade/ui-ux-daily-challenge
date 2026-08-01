@@ -33,8 +33,9 @@ years is the honest, defensible claim.
 
 1. Design the prompt for today (check `SCHEDULE.csv` for the row matching today's date).
 2. Export a PNG/JPG of the final screen(s) into `work/<year>/week-<NN>/day-<NNN>-<slug>.png`.
-3. Add one row to [`PROGRESS.md`](PROGRESS.md) with the date, prompt, thumbnail, and a link
-   to the live Figma file.
+3. Add one row to [`PROGRESS.md`](PROGRESS.md) with the date, prompt, a **one-sentence
+   rationale** (the key decision you made and why — not a description of what's on screen),
+   the thumbnail, and a link to the live Figma file.
 4. Commit and push:
    ```bash
    git add .
@@ -44,11 +45,38 @@ years is the honest, defensible claim.
    Commit **on the day you complete the work** — the commit graph is only credible if the
    dates are real.
 
+**Keep Figma share links set to "anyone with the link can view"** — this is your backup.
+If a Figma file ever gets deleted or access changes, the exported PNGs in `work/` still
+prove the work happened even if the live/editable source doesn't survive.
+
 ## Phase 4: case studies
 
 Case studies get a full write-up (problem, process, decisions, outcome) in
 `case-studies/<slug>/README.md` instead of just an image — these are the 3–5 pieces you
 lead with in interviews and on your resume.
+
+## Feedback loop
+
+Practicing alone for 2 years without outside input reinforces the same mistakes. Every
+2–3 weeks, get real feedback and log it in the **Feedback log** section of `PROGRESS.md`:
+
+- **[ADPList](https://adplist.org)** — free 1:1 mentorship from working designers, most
+  students don't know this exists.
+- **r/UXDesign** or **r/design_critiques** — post work for community critique.
+
+## Redo ritual (every ~6 months)
+
+Pick one prompt from your first 20 days and redesign it from scratch with everything
+you've learned since. Log it side-by-side in the **Redo log** section of `PROGRESS.md`.
+A visible before/after on your own timeline is the strongest single piece of proof you
+can show in an interview — stronger than volume alone.
+
+## Public gallery (Behance)
+
+GitHub is where you *prove* consistency (the commit history); it's not where design
+recruiters browse. Mirror your best pieces to a free **[Behance](https://behance.net)**
+profile as you go, and link back to this repo from your Behance bio for "see the full
+2-year process." Put the Behance link in your resume/LinkedIn alongside the GitHub link.
 
 ## Resume / LinkedIn line
 
