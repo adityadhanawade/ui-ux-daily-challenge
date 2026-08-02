@@ -79,6 +79,29 @@ def update_streak_in_readme(current, longest):
         f.write(content)
 
 
+def update_progress_bar_in_readme(completed, total, bar_width=20):
+    with open(README_PATH, encoding="utf-8") as f:
+        content = f.read()
+
+    filled = round(bar_width * completed / total) if total else 0
+    bar = "█" * filled + "░" * (bar_width - filled)
+    pct = (completed / total * 100) if total else 0
+    new_block = (
+        f"<!-- PROGRESS_BAR_START -->\n"
+        f"`{bar}` **{completed} / {total} days ({pct:.1f}%)**\n"
+        f"<!-- PROGRESS_BAR_END -->"
+    )
+    content = re.sub(
+        r"<!-- PROGRESS_BAR_START -->.*?<!-- PROGRESS_BAR_END -->",
+        new_block,
+        content,
+        flags=re.DOTALL,
+    )
+
+    with open(README_PATH, "w", encoding="utf-8") as f:
+        f.write(content)
+
+
 def main():
     if len(sys.argv) != 5:
         print(__doc__)
@@ -133,6 +156,7 @@ def main():
 
     current_streak, longest_streak = compute_streaks(content)
     update_streak_in_readme(current_streak, longest_streak)
+    update_progress_bar_in_readme(day_num, len(rows))
 
     # Report tomorrow's task
     next_row = rows[idx + 1] if idx + 1 < len(rows) else None

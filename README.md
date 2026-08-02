@@ -11,6 +11,10 @@ consistency, and the work itself is a real portfolio.
 🔥 **Current streak:** 2 days · **Longest streak:** 2 days
 <!-- STREAK_END -->
 
+<!-- PROGRESS_BAR_START -->
+`░░░░░░░░░░░░░░░░░░░░` **2 / 520 days (0.4%)**
+<!-- PROGRESS_BAR_END -->
+
 ## Why this exists
 
 A certificate says "I took a course." This says "here are 500+ real design decisions,
