@@ -8,12 +8,16 @@ consistency, and the work itself is a real portfolio.
 **Live portfolio:** https://adityadhanawade.github.io/ui-ux-daily-challenge/ *(enable GitHub Pages → Settings → Pages → source: `/docs`)*
 
 <!-- STREAK_START -->
-🔥 **Current streak:** 2 days · **Longest streak:** 2 days
+![streak](https://img.shields.io/badge/streak-2_days-orange?style=flat-square) ![longest streak](https://img.shields.io/badge/longest_streak-2_days-blueviolet?style=flat-square)
 <!-- STREAK_END -->
 
 <!-- PROGRESS_BAR_START -->
-`░░░░░░░░░░░░░░░░░░░░` **2 / 520 days (0.4%)**
+![overall progress](https://img.shields.io/badge/overall_progress-2%2F520_%280.4%25%29-brightgreen?style=flat-square)
 <!-- PROGRESS_BAR_END -->
+
+<!-- PHASE_PROGRESS_START -->
+![phase 1: fundamentals](https://img.shields.io/badge/phase_1%3A_fundamentals-2%2F100_%282.0%25%29-blue?style=flat-square)
+<!-- PHASE_PROGRESS_END -->
 
 ## Why this exists
 
