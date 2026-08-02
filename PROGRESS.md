@@ -8,6 +8,7 @@ below unless you're fixing a mistake.
 | Day | Date | Phase | Prompt | Rationale | Thumbnail | Figma Link |
 |---|---|---|---|---|---|---|
 | 1 | 2026-08-01 | 1 - Fundamentals | Sign up screen | Made the Sign Up button full-width so it's the clear next action | ![thumb](work/2026/week-01/day-001-signup-screen.png) | [Figma](https://www.figma.com/design/c04LYgpPDgWmMRb97pS3hR/UI-Challenge---Day-001---Sign-up-screen?m=auto&t=sJk1CmEhvYetOhJJ-1) |
+| 2 | 2026-08-02 | 1 - Fundamentals | Log in screen | Used a frosted glass card over a photo background to make the login feel warm and branded instead of a plain white form. | ![thumb](work/2026/week-01/day-002-login-screen.png) | [Figma](https://www.figma.com/design/fgMk5FOTUbYvCmKDZM506W/UI-Challenge---Day-002---Log-in-screen?m=auto&t=6qsmtB4l5BbB7IRI-6) |
 <!-- COMPLETE_DAY_INSERT_MARKER -->
 
 ## Redo log
