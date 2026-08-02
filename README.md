@@ -7,6 +7,10 @@ consistency, and the work itself is a real portfolio.
 
 **Live portfolio:** https://adityadhanawade.github.io/ui-ux-daily-challenge/ *(enable GitHub Pages → Settings → Pages → source: `/docs`)*
 
+<!-- STREAK_START -->
+🔥 **Current streak:** 2 days · **Longest streak:** 2 days
+<!-- STREAK_END -->
+
 ## Why this exists
 
 A certificate says "I took a course." This says "here are 500+ real design decisions,
