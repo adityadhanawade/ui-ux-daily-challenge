@@ -17,12 +17,14 @@ import datetime
 import re
 import sys
 import os
-import urllib.parse
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 SCHEDULE_PATH = os.path.join(ROOT, "SCHEDULE.csv")
 PROGRESS_PATH = os.path.join(ROOT, "PROGRESS.md")
 README_PATH = os.path.join(ROOT, "README.md")
+
+ROW_RE = re.compile(r"^\|\s*(\d+)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|")
+
 
 def next_workday(d):
     while True:
@@ -31,34 +33,23 @@ def next_workday(d):
             return d
 
 
-PROGRESS_ROW_RE = re.compile(r"^\|\s*(\d+)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+?)\s*\|")
-
-
-def extract_progress_rows(progress_content):
-    """Parse (day, date, phase) out of every logged row in PROGRESS.md."""
+def compute_streaks(progress_content):
+    """Read completed (day, date) rows from PROGRESS.md and return (current, longest) streaks,
+    where a streak is unbroken consecutive calendar days with a logged entry (weekends count
+    if you actually worked on them, matching how a normal habit streak works)."""
     entries = []
     for line in progress_content.splitlines():
-        m = PROGRESS_ROW_RE.match(line)
+        m = ROW_RE.match(line)
         if m:
-            entries.append({
-                "day": int(m.group(1)),
-                "date": datetime.date.fromisoformat(m.group(2)),
-                "phase": m.group(3),
-            })
-    entries.sort(key=lambda e: e["day"])
-    return entries
+            entries.append((int(m.group(1)), datetime.date.fromisoformat(m.group(2))))
+    entries.sort(key=lambda e: e[0])
 
-
-def compute_streaks(entries):
-    """Return (current, longest) streaks, where a streak is unbroken consecutive calendar
-    days with a logged entry (weekends count if you actually worked on them, matching how
-    a normal habit streak works)."""
     if not entries:
         return 0, 0
 
     current = longest = 1
-    for prev, cur in zip(entries, entries[1:]):
-        if cur["date"] == prev["date"] + datetime.timedelta(days=1):
+    for (_, prev_date), (_, date) in zip(entries, entries[1:]):
+        if date == prev_date + datetime.timedelta(days=1):
             current += 1
         else:
             current = 1
@@ -67,34 +58,14 @@ def compute_streaks(entries):
     return current, longest
 
 
-def badge_segment(text):
-    """Escape text for use in a shields.io static badge URL segment: shields.io's own
-    escaping for '-'/'_'/' ' first, then percent-encode anything else unsafe in a URL
-    path segment (/, %, (, ), :, etc.) so the message doesn't break the badge URL."""
-    text = text.replace("-", "--").replace("_", "__").replace(" ", "_")
-    return urllib.parse.quote(text, safe="")
-
-
-def shields_badge(label, message, color):
-    return (
-        f"![{label}](https://img.shields.io/badge/"
-        f"{badge_segment(label)}-{badge_segment(message)}-{color}?style=flat-square)"
-    )
-
-
 def update_streak_in_readme(current, longest):
     with open(README_PATH, encoding="utf-8") as f:
         content = f.read()
 
-    streak_badge = shields_badge(
-        "streak", f"{current} day{'s' if current != 1 else ''}", "orange"
-    )
-    longest_badge = shields_badge(
-        "longest streak", f"{longest} day{'s' if longest != 1 else ''}", "blueviolet"
-    )
     new_block = (
         f"<!-- STREAK_START -->\n"
-        f"{streak_badge} {longest_badge}\n"
+        f"\U0001f525 **Current streak:** {current} day{'s' if current != 1 else ''} · "
+        f"**Longest streak:** {longest} day{'s' if longest != 1 else ''}\n"
         f"<!-- STREAK_END -->"
     )
     content = re.sub(
@@ -108,15 +79,16 @@ def update_streak_in_readme(current, longest):
         f.write(content)
 
 
-def update_progress_bar_in_readme(completed, total):
+def update_progress_bar_in_readme(completed, total, bar_width=20):
     with open(README_PATH, encoding="utf-8") as f:
         content = f.read()
 
+    filled = round(bar_width * completed / total) if total else 0
+    bar = "█" * filled + "░" * (bar_width - filled)
     pct = (completed / total * 100) if total else 0
-    badge = shields_badge("overall progress", f"{completed}/{total} ({pct:.1f}%)", "brightgreen")
     new_block = (
         f"<!-- PROGRESS_BAR_START -->\n"
-        f"{badge}\n"
+        f"`{bar}` **{completed} / {total} days ({pct:.1f}%)**\n"
         f"<!-- PROGRESS_BAR_END -->"
     )
     content = re.sub(
@@ -125,41 +97,6 @@ def update_progress_bar_in_readme(completed, total):
         content,
         flags=re.DOTALL,
     )
-
-    with open(README_PATH, "w", encoding="utf-8") as f:
-        f.write(content)
-
-
-def update_phase_progress_in_readme(phase, entries, schedule_rows):
-    with open(README_PATH, encoding="utf-8") as f:
-        content = f.read()
-
-    total_in_phase = sum(1 for r in schedule_rows if r["Phase"] == phase)
-    completed_in_phase = sum(1 for e in entries if e["phase"] == phase)
-    pct = (completed_in_phase / total_in_phase * 100) if total_in_phase else 0
-
-    # "1 - Fundamentals" -> "Phase 1: Fundamentals"
-    label = "phase " + phase.replace(" - ", ": ", 1).lower()
-    badge = shields_badge(label, f"{completed_in_phase}/{total_in_phase} ({pct:.1f}%)", "blue")
-
-    new_block = (
-        f"<!-- PHASE_PROGRESS_START -->\n"
-        f"{badge}\n"
-        f"<!-- PHASE_PROGRESS_END -->"
-    )
-    if "<!-- PHASE_PROGRESS_START -->" in content:
-        content = re.sub(
-            r"<!-- PHASE_PROGRESS_START -->.*?<!-- PHASE_PROGRESS_END -->",
-            new_block,
-            content,
-            flags=re.DOTALL,
-        )
-    else:
-        content = content.replace(
-            "<!-- PROGRESS_BAR_END -->",
-            "<!-- PROGRESS_BAR_END -->\n\n" + new_block,
-            1,
-        )
 
     with open(README_PATH, "w", encoding="utf-8") as f:
         f.write(content)
@@ -217,11 +154,9 @@ def main():
     with open(PROGRESS_PATH, "w", encoding="utf-8") as f:
         f.write(content)
 
-    entries = extract_progress_rows(content)
-    current_streak, longest_streak = compute_streaks(entries)
+    current_streak, longest_streak = compute_streaks(content)
     update_streak_in_readme(current_streak, longest_streak)
     update_progress_bar_in_readme(day_num, len(rows))
-    update_phase_progress_in_readme(phase, entries, rows)
 
     # Report tomorrow's task
     next_row = rows[idx + 1] if idx + 1 < len(rows) else None
