@@ -8,11 +8,11 @@ consistency, and the work itself is a real portfolio.
 **Live portfolio:** https://adityadhanawade.github.io/ui-ux-daily-challenge/ *(enable GitHub Pages → Settings → Pages → source: `/docs`)*
 
 <!-- STREAK_START -->
-🔥 **Current streak:** 2 days · **Longest streak:** 2 days
+🔥 **Current streak:** 3 days · **Longest streak:** 3 days
 <!-- STREAK_END -->
 
 <!-- PROGRESS_BAR_START -->
-`░░░░░░░░░░░░░░░░░░░░` **2 / 520 days (0.4%)**
+`░░░░░░░░░░░░░░░░░░░░` **3 / 520 days (0.6%)**
 <!-- PROGRESS_BAR_END -->
 
 ## Why this exists
