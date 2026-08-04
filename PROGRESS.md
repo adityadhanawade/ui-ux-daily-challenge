@@ -10,6 +10,7 @@ below unless you're fixing a mistake.
 | 1 | 2026-08-01 | 1 - Fundamentals | Sign up screen | Made the Sign Up button full-width so it's the clear next action | ![thumb](work/2026/week-01/day-001-signup-screen.png) | [Figma](https://www.figma.com/design/c04LYgpPDgWmMRb97pS3hR/UI-Challenge---Day-001---Sign-up-screen?m=auto&t=sJk1CmEhvYetOhJJ-1) |
 | 2 | 2026-08-02 | 1 - Fundamentals | Log in screen | Used a frosted glass card over a photo background to make the login feel warm and branded instead of a plain white form. | ![thumb](work/2026/week-01/day-002-login-screen.png) | [Figma](https://www.figma.com/design/fgMk5FOTUbYvCmKDZM506W/UI-Challenge---Day-002---Log-in-screen?m=auto&t=6qsmtB4l5BbB7IRI-6) |
 | 3 | 2026-08-03 | 1 - Fundamentals | Forgot password flow | Used a 4-digit OTP verification step instead of a magic-link email, with consistent pill-button styling across both screens. | ![thumb](work/2026/week-01/day-003-forgot-password-flow.png) | [Figma](https://www.figma.com/design/oA7ihu2hW3izAdhXdBtzPy/UI-UX-Challenge---Day-3---Forgot-password-flow?m=auto&t=4OMhPBkaQM5QJtCM-6) |
+| 4 | 2026-08-04 | 1 - Fundamentals | Onboarding slide (1 of 3) | Used a bold circular illustration frame to give the onboarding concept visual weight before any text loads. | ![thumb](work/2026/week-01/day-004-onboarding-slide-1.png) | [Figma](https://www.figma.com/design/QXlx0WjnHo1ea5aVvxmxxd/UI-UX-Challenge---Day-4---Onboarding-slide--1-of-3-?m=auto&t=RCSXE2j9SuQFNZFw-6) |
 <!-- COMPLETE_DAY_INSERT_MARKER -->
 
 ## Redo log
