@@ -75,7 +75,12 @@ lead with in interviews and on your resume.
 ## Feedback loop
 
 Practicing alone for 2 years without outside input reinforces the same mistakes. Every
-2–3 weeks, get real feedback and log it in the **Feedback log** section of `PROGRESS.md`:
+completed day, I run a critique pass on the new screen (and how it holds up
+against prior screens) and logs it in the **Feedback log** section of `PROGRESS.md` —
+this is the daily baseline since a human loop isn't practical yet as a student.
+
+On top of that, every 2–3 weeks, get real outside feedback when possible and log it the
+same way:
 
 - **[ADPList](https://adplist.org)** — free 1:1 mentorship from working designers, most
   students don't know this exists.
