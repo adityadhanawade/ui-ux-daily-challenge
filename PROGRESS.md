@@ -31,4 +31,4 @@ you changed as a result. Self-practice alone plateaus — this is what prevents 
 
 | Date | Source (ADPList / Reddit / other) | Feedback received | What I changed |
 |---|---|---|---|
-| | | | |
+| 2026-08-05 | Critique pass (days 1-5) | No shared brand accent color across screens (black/yellow-green/dusty-rose/purple); "HIGGISFIELD" typo on Day 4 vs correct "HiggsField" on Day 1; icon style inconsistent between Day 4 (flat) and Day 5 (gradient); wordmark present on some screens, missing on others; Day 3 has excessive unused whitespace; Day 3 offers social login on a password-recovery screen, which doesn't logically help recover a password. | Pending — apply a consistent accent color and fix the brand typo starting Day 6, carry forward into future redos of Days 1-4. |
