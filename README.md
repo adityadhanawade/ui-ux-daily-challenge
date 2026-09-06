@@ -8,11 +8,11 @@ consistency, and the work itself is a real body of work.
 **Live site:** https://adityadhanawade.github.io/ui-ux-daily-challenge/ *(enable GitHub Pages → Settings → Pages → source: `/docs`)*
 
 <!-- STREAK_START -->
-🔥 **Current streak:** 24 days · **Longest streak:** 24 days
+🔥 **Current streak:** 25 days · **Longest streak:** 25 days
 <!-- STREAK_END -->
 
 <!-- PROGRESS_BAR_START -->
-`█░░░░░░░░░░░░░░░░░░░` **34 / 520 days (6.5%)**
+`█░░░░░░░░░░░░░░░░░░░` **35 / 520 days (6.7%)**
 <!-- PROGRESS_BAR_END -->
 
 ## Why this exists
