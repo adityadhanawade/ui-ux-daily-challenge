@@ -5,8 +5,6 @@ A structured, 2-year (Aug 2026 → Jul 2028) UI/UX design practice log: 520 desi
 design export and a link to the source file, so the commit history itself is proof of
 consistency, and the work itself is a real body of work.
 
-**Live site:** https://adityadhanawade.github.io/ui-ux-daily-challenge/ *(enable GitHub Pages → Settings → Pages → source: `/docs`)*
-
 <!-- STREAK_START -->
 🔥 **Current streak:** 25 days · **Longest streak:** 25 days
 <!-- STREAK_END -->
