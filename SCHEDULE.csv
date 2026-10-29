@@ -82,440 +82,440 @@ Day,Date,Week,Phase,Type,Prompt
 81,2026-10-25,17,1 - Fundamentals,single-screen,Table reservation screen
 82,2026-10-26,17,1 - Fundamentals,single-screen,Ride booking screen
 83,2026-10-27,17,1 - Fundamentals,single-screen,Ride in-progress / map screen
-84,2026-10-28,17,1 - Fundamentals,single-screen,Flight booking - search screen
-85,2026-10-29,17,1 - Fundamentals,single-screen,Flight booking - seat selection
-86,2026-10-30,18,1 - Fundamentals,single-screen,Hotel listing screen
-87,2026-11-02,18,1 - Fundamentals,single-screen,Hotel detail / gallery screen
-88,2026-11-03,18,1 - Fundamentals,single-screen,Travel itinerary screen
-89,2026-11-04,18,1 - Fundamentals,single-screen,Boarding pass screen
-90,2026-11-05,18,1 - Fundamentals,single-screen,Job listing screen
-91,2026-11-06,19,1 - Fundamentals,single-screen,Job application form
-92,2026-11-09,19,1 - Fundamentals,single-screen,Resume upload screen
-93,2026-11-10,19,1 - Fundamentals,single-screen,Interview scheduler screen
-94,2026-11-11,19,1 - Fundamentals,single-screen,Course catalog screen
-95,2026-11-12,19,1 - Fundamentals,single-screen,Course detail / syllabus screen
-96,2026-11-13,20,1 - Fundamentals,single-screen,Video lesson player screen
-97,2026-11-16,20,1 - Fundamentals,single-screen,Quiz / assessment screen
-98,2026-11-17,20,1 - Fundamentals,single-screen,Certificate download screen
-99,2026-11-18,20,1 - Fundamentals,single-screen,Team / org directory screen
-100,2026-11-19,20,1 - Fundamentals,single-screen,Kanban board screen
-101,2026-11-20,21,2 - Patterns & Systems,pattern,Design a empty state for a fintech app
-102,2026-11-23,21,2 - Patterns & Systems,pattern,Design a data table with sorting for a fintech app
-103,2026-11-24,21,2 - Patterns & Systems,pattern,Design a file uploader for a fintech app
-104,2026-11-25,21,2 - Patterns & Systems,pattern,Design a empty state for a healthtech app
-105,2026-11-26,21,2 - Patterns & Systems,pattern,Design a data table with sorting for a healthtech app
-106,2026-11-27,22,2 - Patterns & Systems,pattern,Design a file uploader for a healthtech app
-107,2026-11-30,22,2 - Patterns & Systems,pattern,Design a empty state for a edtech app
-108,2026-12-01,22,2 - Patterns & Systems,pattern,Design a data table with sorting for a edtech app
-109,2026-12-02,22,2 - Patterns & Systems,pattern,Design a file uploader for a edtech app
-110,2026-12-03,22,2 - Patterns & Systems,pattern,Design a empty state for a foodtech / delivery app
-111,2026-12-04,23,2 - Patterns & Systems,pattern,Design a data table with sorting for a foodtech / delivery app
-112,2026-12-07,23,2 - Patterns & Systems,pattern,Design a file uploader for a foodtech / delivery app
-113,2026-12-08,23,2 - Patterns & Systems,pattern,Design a empty state for a travel & hospitality app
-114,2026-12-09,23,2 - Patterns & Systems,pattern,Design a data table with sorting for a travel & hospitality app
-115,2026-12-10,23,2 - Patterns & Systems,pattern,Design a file uploader for a travel & hospitality app
-116,2026-12-11,24,2 - Patterns & Systems,pattern,Design a empty state for a e-commerce app
-117,2026-12-14,24,2 - Patterns & Systems,pattern,Design a data table with sorting for a e-commerce app
-118,2026-12-15,24,2 - Patterns & Systems,pattern,Design a file uploader for a e-commerce app
-119,2026-12-16,24,2 - Patterns & Systems,pattern,Design a empty state for a SaaS / productivity app
-120,2026-12-17,24,2 - Patterns & Systems,pattern,Design a data table with sorting for a SaaS / productivity app
-121,2026-12-18,25,2 - Patterns & Systems,pattern,Design a file uploader for a SaaS / productivity app
-122,2026-12-21,25,2 - Patterns & Systems,pattern,Design a empty state for a social / community app
-123,2026-12-22,25,2 - Patterns & Systems,pattern,Design a data table with sorting for a social / community app
-124,2026-12-23,25,2 - Patterns & Systems,pattern,Design a file uploader for a social / community app
-125,2026-12-24,25,2 - Patterns & Systems,pattern,Design a empty state for a gaming app
-126,2026-12-25,26,2 - Patterns & Systems,pattern,Design a data table with sorting for a gaming app
-127,2026-12-28,26,2 - Patterns & Systems,pattern,Design a file uploader for a gaming app
-128,2026-12-29,26,2 - Patterns & Systems,pattern,Design a empty state for a real estate app
-129,2026-12-30,26,2 - Patterns & Systems,pattern,Design a data table with sorting for a real estate app
-130,2026-12-31,26,2 - Patterns & Systems,pattern,Design a file uploader for a real estate app
-131,2027-01-01,27,2 - Patterns & Systems,pattern,Design a onboarding carousel for a fintech app
-132,2027-01-04,27,2 - Patterns & Systems,pattern,Design a card grid for a fintech app
-133,2027-01-05,27,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a fintech app
-134,2027-01-06,27,2 - Patterns & Systems,pattern,Design a onboarding carousel for a healthtech app
-135,2027-01-07,27,2 - Patterns & Systems,pattern,Design a card grid for a healthtech app
-136,2027-01-08,28,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a healthtech app
-137,2027-01-11,28,2 - Patterns & Systems,pattern,Design a onboarding carousel for a edtech app
-138,2027-01-12,28,2 - Patterns & Systems,pattern,Design a card grid for a edtech app
-139,2027-01-13,28,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a edtech app
-140,2027-01-14,28,2 - Patterns & Systems,pattern,Design a onboarding carousel for a foodtech / delivery app
-141,2027-01-15,29,2 - Patterns & Systems,pattern,Design a card grid for a foodtech / delivery app
-142,2027-01-18,29,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a foodtech / delivery app
-143,2027-01-19,29,2 - Patterns & Systems,pattern,Design a onboarding carousel for a travel & hospitality app
-144,2027-01-20,29,2 - Patterns & Systems,pattern,Design a card grid for a travel & hospitality app
-145,2027-01-21,29,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a travel & hospitality app
-146,2027-01-22,30,2 - Patterns & Systems,pattern,Design a onboarding carousel for a e-commerce app
-147,2027-01-25,30,2 - Patterns & Systems,pattern,Design a card grid for a e-commerce app
-148,2027-01-26,30,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a e-commerce app
-149,2027-01-27,30,2 - Patterns & Systems,pattern,Design a onboarding carousel for a SaaS / productivity app
-150,2027-01-28,30,2 - Patterns & Systems,pattern,Design a card grid for a SaaS / productivity app
-151,2027-01-29,31,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a SaaS / productivity app
-152,2027-02-01,31,2 - Patterns & Systems,pattern,Design a onboarding carousel for a social / community app
-153,2027-02-02,31,2 - Patterns & Systems,pattern,Design a card grid for a social / community app
-154,2027-02-03,31,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a social / community app
-155,2027-02-04,31,2 - Patterns & Systems,pattern,Design a onboarding carousel for a gaming app
-156,2027-02-05,32,2 - Patterns & Systems,pattern,Design a card grid for a gaming app
-157,2027-02-08,32,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a gaming app
-158,2027-02-09,32,2 - Patterns & Systems,pattern,Design a onboarding carousel for a real estate app
-159,2027-02-10,32,2 - Patterns & Systems,pattern,Design a card grid for a real estate app
-160,2027-02-11,32,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a real estate app
-161,2027-02-12,33,2 - Patterns & Systems,pattern,Design a notification center for a fintech app
-162,2027-02-15,33,2 - Patterns & Systems,pattern,Design a modal / dialog for a fintech app
-163,2027-02-16,33,2 - Patterns & Systems,pattern,Design a map with pins for a fintech app
-164,2027-02-17,33,2 - Patterns & Systems,pattern,Design a notification center for a healthtech app
-165,2027-02-18,33,2 - Patterns & Systems,pattern,Design a modal / dialog for a healthtech app
-166,2027-02-19,34,2 - Patterns & Systems,pattern,Design a map with pins for a healthtech app
-167,2027-02-22,34,2 - Patterns & Systems,pattern,Design a notification center for a edtech app
-168,2027-02-23,34,2 - Patterns & Systems,pattern,Design a modal / dialog for a edtech app
-169,2027-02-24,34,2 - Patterns & Systems,pattern,Design a map with pins for a edtech app
-170,2027-02-25,34,2 - Patterns & Systems,pattern,Design a notification center for a foodtech / delivery app
-171,2027-02-26,35,2 - Patterns & Systems,pattern,Design a modal / dialog for a foodtech / delivery app
-172,2027-03-01,35,2 - Patterns & Systems,pattern,Design a map with pins for a foodtech / delivery app
-173,2027-03-02,35,2 - Patterns & Systems,pattern,Design a notification center for a travel & hospitality app
-174,2027-03-03,35,2 - Patterns & Systems,pattern,Design a modal / dialog for a travel & hospitality app
-175,2027-03-04,35,2 - Patterns & Systems,pattern,Design a map with pins for a travel & hospitality app
-176,2027-03-05,36,2 - Patterns & Systems,pattern,Design a notification center for a e-commerce app
-177,2027-03-08,36,2 - Patterns & Systems,pattern,Design a modal / dialog for a e-commerce app
-178,2027-03-09,36,2 - Patterns & Systems,pattern,Design a map with pins for a e-commerce app
-179,2027-03-10,36,2 - Patterns & Systems,pattern,Design a notification center for a SaaS / productivity app
-180,2027-03-11,36,2 - Patterns & Systems,pattern,Design a modal / dialog for a SaaS / productivity app
-181,2027-03-12,37,2 - Patterns & Systems,pattern,Design a map with pins for a SaaS / productivity app
-182,2027-03-15,37,2 - Patterns & Systems,pattern,Design a notification center for a social / community app
-183,2027-03-16,37,2 - Patterns & Systems,pattern,Design a modal / dialog for a social / community app
-184,2027-03-17,37,2 - Patterns & Systems,pattern,Design a map with pins for a social / community app
-185,2027-03-18,37,2 - Patterns & Systems,pattern,Design a notification center for a gaming app
-186,2027-03-19,38,2 - Patterns & Systems,pattern,Design a modal / dialog for a gaming app
-187,2027-03-22,38,2 - Patterns & Systems,pattern,Design a map with pins for a gaming app
-188,2027-03-23,38,2 - Patterns & Systems,pattern,Design a notification center for a real estate app
-189,2027-03-24,38,2 - Patterns & Systems,pattern,Design a modal / dialog for a real estate app
-190,2027-03-25,38,2 - Patterns & Systems,pattern,Design a map with pins for a real estate app
-191,2027-03-26,39,2 - Patterns & Systems,pattern,Design a search-with-filters for a fintech app
-192,2027-03-29,39,2 - Patterns & Systems,pattern,Design a toast notification set for a fintech app
-193,2027-03-30,39,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a fintech app
-194,2027-03-31,39,2 - Patterns & Systems,pattern,Design a search-with-filters for a healthtech app
-195,2027-04-01,39,2 - Patterns & Systems,pattern,Design a toast notification set for a healthtech app
-196,2027-04-02,40,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a healthtech app
-197,2027-04-05,40,2 - Patterns & Systems,pattern,Design a search-with-filters for a edtech app
-198,2027-04-06,40,2 - Patterns & Systems,pattern,Design a toast notification set for a edtech app
-199,2027-04-07,40,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a edtech app
-200,2027-04-08,40,2 - Patterns & Systems,pattern,Design a search-with-filters for a foodtech / delivery app
-201,2027-04-09,41,2 - Patterns & Systems,pattern,Design a toast notification set for a foodtech / delivery app
-202,2027-04-12,41,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a foodtech / delivery app
-203,2027-04-13,41,2 - Patterns & Systems,pattern,Design a search-with-filters for a travel & hospitality app
-204,2027-04-14,41,2 - Patterns & Systems,pattern,Design a toast notification set for a travel & hospitality app
-205,2027-04-15,41,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a travel & hospitality app
-206,2027-04-16,42,2 - Patterns & Systems,pattern,Design a search-with-filters for a e-commerce app
-207,2027-04-19,42,2 - Patterns & Systems,pattern,Design a toast notification set for a e-commerce app
-208,2027-04-20,42,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a e-commerce app
-209,2027-04-21,42,2 - Patterns & Systems,pattern,Design a search-with-filters for a SaaS / productivity app
-210,2027-04-22,42,2 - Patterns & Systems,pattern,Design a toast notification set for a SaaS / productivity app
-211,2027-04-23,43,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a SaaS / productivity app
-212,2027-04-26,43,2 - Patterns & Systems,pattern,Design a search-with-filters for a social / community app
-213,2027-04-27,43,2 - Patterns & Systems,pattern,Design a toast notification set for a social / community app
-214,2027-04-28,43,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a social / community app
-215,2027-04-29,43,2 - Patterns & Systems,pattern,Design a search-with-filters for a gaming app
-216,2027-04-30,44,2 - Patterns & Systems,pattern,Design a toast notification set for a gaming app
-217,2027-05-03,44,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a gaming app
-218,2027-05-04,44,2 - Patterns & Systems,pattern,Design a search-with-filters for a real estate app
-219,2027-05-05,44,2 - Patterns & Systems,pattern,Design a toast notification set for a real estate app
-220,2027-05-06,44,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a real estate app
-221,2027-05-07,45,2 - Patterns & Systems,pattern,Design a pricing table for a fintech app
-222,2027-05-10,45,2 - Patterns & Systems,pattern,Design a sidebar navigation for a fintech app
-223,2027-05-11,45,2 - Patterns & Systems,pattern,Design a leaderboard for a fintech app
-224,2027-05-12,45,2 - Patterns & Systems,pattern,Design a pricing table for a healthtech app
-225,2027-05-13,45,2 - Patterns & Systems,pattern,Design a sidebar navigation for a healthtech app
-226,2027-05-14,46,2 - Patterns & Systems,pattern,Design a leaderboard for a healthtech app
-227,2027-05-17,46,2 - Patterns & Systems,pattern,Design a pricing table for a edtech app
-228,2027-05-18,46,2 - Patterns & Systems,pattern,Design a sidebar navigation for a edtech app
-229,2027-05-19,46,2 - Patterns & Systems,pattern,Design a leaderboard for a edtech app
-230,2027-05-20,46,2 - Patterns & Systems,pattern,Design a pricing table for a foodtech / delivery app
-231,2027-05-21,47,2 - Patterns & Systems,pattern,Design a sidebar navigation for a foodtech / delivery app
-232,2027-05-24,47,2 - Patterns & Systems,pattern,Design a leaderboard for a foodtech / delivery app
-233,2027-05-25,47,2 - Patterns & Systems,pattern,Design a pricing table for a travel & hospitality app
-234,2027-05-26,47,2 - Patterns & Systems,pattern,Design a sidebar navigation for a travel & hospitality app
-235,2027-05-27,47,2 - Patterns & Systems,pattern,Design a leaderboard for a travel & hospitality app
-236,2027-05-28,48,2 - Patterns & Systems,pattern,Design a pricing table for a e-commerce app
-237,2027-05-31,48,2 - Patterns & Systems,pattern,Design a sidebar navigation for a e-commerce app
-238,2027-06-01,48,2 - Patterns & Systems,pattern,Design a leaderboard for a e-commerce app
-239,2027-06-02,48,2 - Patterns & Systems,pattern,Design a pricing table for a SaaS / productivity app
-240,2027-06-03,48,2 - Patterns & Systems,pattern,Design a sidebar navigation for a SaaS / productivity app
-241,2027-06-04,49,2 - Patterns & Systems,pattern,Design a leaderboard for a SaaS / productivity app
-242,2027-06-07,49,2 - Patterns & Systems,pattern,Design a pricing table for a social / community app
-243,2027-06-08,49,2 - Patterns & Systems,pattern,Design a sidebar navigation for a social / community app
-244,2027-06-09,49,2 - Patterns & Systems,pattern,Design a leaderboard for a social / community app
-245,2027-06-10,49,2 - Patterns & Systems,pattern,Design a pricing table for a gaming app
-246,2027-06-11,50,2 - Patterns & Systems,pattern,Design a sidebar navigation for a gaming app
-247,2027-06-14,50,2 - Patterns & Systems,pattern,Design a leaderboard for a gaming app
-248,2027-06-15,50,2 - Patterns & Systems,pattern,Design a pricing table for a real estate app
-249,2027-06-16,50,2 - Patterns & Systems,pattern,Design a sidebar navigation for a real estate app
-250,2027-06-17,50,2 - Patterns & Systems,pattern,Design a leaderboard for a real estate app
-251,2027-06-18,51,2 - Patterns & Systems,pattern,Design a settings page for a fintech app
-252,2027-06-21,51,2 - Patterns & Systems,pattern,Design a bottom sheet for a fintech app
-253,2027-06-22,51,2 - Patterns & Systems,pattern,Design a referral program screen for a fintech app
-254,2027-06-23,51,2 - Patterns & Systems,pattern,Design a settings page for a healthtech app
-255,2027-06-24,51,2 - Patterns & Systems,pattern,Design a bottom sheet for a healthtech app
-256,2027-06-25,52,2 - Patterns & Systems,pattern,Design a referral program screen for a healthtech app
-257,2027-06-28,52,2 - Patterns & Systems,pattern,Design a settings page for a edtech app
-258,2027-06-29,52,2 - Patterns & Systems,pattern,Design a bottom sheet for a edtech app
-259,2027-06-30,52,2 - Patterns & Systems,pattern,Design a referral program screen for a edtech app
-260,2027-07-01,52,2 - Patterns & Systems,pattern,Design a settings page for a foodtech / delivery app
-261,2027-07-02,53,2 - Patterns & Systems,pattern,Design a bottom sheet for a foodtech / delivery app
-262,2027-07-05,53,2 - Patterns & Systems,pattern,Design a referral program screen for a foodtech / delivery app
-263,2027-07-06,53,2 - Patterns & Systems,pattern,Design a settings page for a travel & hospitality app
-264,2027-07-07,53,2 - Patterns & Systems,pattern,Design a bottom sheet for a travel & hospitality app
-265,2027-07-08,53,2 - Patterns & Systems,pattern,Design a referral program screen for a travel & hospitality app
-266,2027-07-09,54,2 - Patterns & Systems,pattern,Design a settings page for a e-commerce app
-267,2027-07-12,54,2 - Patterns & Systems,pattern,Design a bottom sheet for a e-commerce app
-268,2027-07-13,54,2 - Patterns & Systems,pattern,Design a referral program screen for a e-commerce app
-269,2027-07-14,54,2 - Patterns & Systems,pattern,Design a settings page for a SaaS / productivity app
-270,2027-07-15,54,2 - Patterns & Systems,pattern,Design a bottom sheet for a SaaS / productivity app
-271,2027-07-16,55,2 - Patterns & Systems,pattern,Design a referral program screen for a SaaS / productivity app
-272,2027-07-19,55,2 - Patterns & Systems,pattern,Design a settings page for a social / community app
-273,2027-07-20,55,2 - Patterns & Systems,pattern,Design a bottom sheet for a social / community app
-274,2027-07-21,55,2 - Patterns & Systems,pattern,Design a referral program screen for a social / community app
-275,2027-07-22,55,2 - Patterns & Systems,pattern,Design a settings page for a gaming app
-276,2027-07-23,56,2 - Patterns & Systems,pattern,Design a bottom sheet for a gaming app
-277,2027-07-26,56,2 - Patterns & Systems,pattern,Design a referral program screen for a gaming app
-278,2027-07-27,56,2 - Patterns & Systems,pattern,Design a settings page for a real estate app
-279,2027-07-28,56,2 - Patterns & Systems,pattern,Design a bottom sheet for a real estate app
-280,2027-07-29,56,2 - Patterns & Systems,pattern,Design a referral program screen for a real estate app
-281,2027-07-30,57,2 - Patterns & Systems,pattern,Design a profile page for a fintech app
-282,2027-08-02,57,2 - Patterns & Systems,pattern,Design a tab navigation for a fintech app
-283,2027-08-03,57,2 - Patterns & Systems,pattern,Design a subscription upsell for a fintech app
-284,2027-08-04,57,2 - Patterns & Systems,pattern,Design a profile page for a healthtech app
-285,2027-08-05,57,2 - Patterns & Systems,pattern,Design a tab navigation for a healthtech app
-286,2027-08-06,58,2 - Patterns & Systems,pattern,Design a subscription upsell for a healthtech app
-287,2027-08-09,58,2 - Patterns & Systems,pattern,Design a profile page for a edtech app
-288,2027-08-10,58,2 - Patterns & Systems,pattern,Design a tab navigation for a edtech app
-289,2027-08-11,58,2 - Patterns & Systems,pattern,Design a subscription upsell for a edtech app
-290,2027-08-12,58,2 - Patterns & Systems,pattern,Design a profile page for a foodtech / delivery app
-291,2027-08-13,59,2 - Patterns & Systems,pattern,Design a tab navigation for a foodtech / delivery app
-292,2027-08-16,59,2 - Patterns & Systems,pattern,Design a subscription upsell for a foodtech / delivery app
-293,2027-08-17,59,2 - Patterns & Systems,pattern,Design a profile page for a travel & hospitality app
-294,2027-08-18,59,2 - Patterns & Systems,pattern,Design a tab navigation for a travel & hospitality app
-295,2027-08-19,59,2 - Patterns & Systems,pattern,Design a subscription upsell for a travel & hospitality app
-296,2027-08-20,60,2 - Patterns & Systems,pattern,Design a profile page for a e-commerce app
-297,2027-08-23,60,2 - Patterns & Systems,pattern,Design a tab navigation for a e-commerce app
-298,2027-08-24,60,2 - Patterns & Systems,pattern,Design a subscription upsell for a e-commerce app
-299,2027-08-25,60,2 - Patterns & Systems,pattern,Design a profile page for a SaaS / productivity app
-300,2027-08-26,60,2 - Patterns & Systems,pattern,Design a tab navigation for a SaaS / productivity app
-301,2027-08-27,61,3 - App Redesigns,flow-screen,Onboarding screen for a bus/metro ticketing app
-302,2027-08-30,61,3 - App Redesigns,flow-screen,Home screen for a bus/metro ticketing app
-303,2027-08-31,61,3 - App Redesigns,flow-screen,Detail / core screen for a bus/metro ticketing app
-304,2027-09-01,61,3 - App Redesigns,flow-screen,Search or filter screen for a bus/metro ticketing app
-305,2027-09-02,61,3 - App Redesigns,flow-screen,Checkout / final-action screen for a bus/metro ticketing app
-306,2027-09-03,62,3 - App Redesigns,flow-screen,Onboarding screen for a local grocery delivery app
-307,2027-09-06,62,3 - App Redesigns,flow-screen,Home screen for a local grocery delivery app
-308,2027-09-07,62,3 - App Redesigns,flow-screen,Detail / core screen for a local grocery delivery app
-309,2027-09-08,62,3 - App Redesigns,flow-screen,Search or filter screen for a local grocery delivery app
-310,2027-09-09,62,3 - App Redesigns,flow-screen,Checkout / final-action screen for a local grocery delivery app
-311,2027-09-10,63,3 - App Redesigns,flow-screen,Onboarding screen for a college portal
-312,2027-09-13,63,3 - App Redesigns,flow-screen,Home screen for a college portal
-313,2027-09-14,63,3 - App Redesigns,flow-screen,Detail / core screen for a college portal
-314,2027-09-15,63,3 - App Redesigns,flow-screen,Search or filter screen for a college portal
-315,2027-09-16,63,3 - App Redesigns,flow-screen,Checkout / final-action screen for a college portal
-316,2027-09-17,64,3 - App Redesigns,flow-screen,Onboarding screen for a job-search app
-317,2027-09-20,64,3 - App Redesigns,flow-screen,Home screen for a job-search app
-318,2027-09-21,64,3 - App Redesigns,flow-screen,Detail / core screen for a job-search app
-319,2027-09-22,64,3 - App Redesigns,flow-screen,Search or filter screen for a job-search app
-320,2027-09-23,64,3 - App Redesigns,flow-screen,Checkout / final-action screen for a job-search app
-321,2027-09-24,65,3 - App Redesigns,flow-screen,Onboarding screen for a note-taking app
-322,2027-09-27,65,3 - App Redesigns,flow-screen,Home screen for a note-taking app
-323,2027-09-28,65,3 - App Redesigns,flow-screen,Detail / core screen for a note-taking app
-324,2027-09-29,65,3 - App Redesigns,flow-screen,Search or filter screen for a note-taking app
-325,2027-09-30,65,3 - App Redesigns,flow-screen,Checkout / final-action screen for a note-taking app
-326,2027-10-01,66,3 - App Redesigns,flow-screen,Onboarding screen for a budgeting app
-327,2027-10-04,66,3 - App Redesigns,flow-screen,Home screen for a budgeting app
-328,2027-10-05,66,3 - App Redesigns,flow-screen,Detail / core screen for a budgeting app
-329,2027-10-06,66,3 - App Redesigns,flow-screen,Search or filter screen for a budgeting app
-330,2027-10-07,66,3 - App Redesigns,flow-screen,Checkout / final-action screen for a budgeting app
-331,2027-10-08,67,3 - App Redesigns,flow-screen,Onboarding screen for a language-learning app
-332,2027-10-11,67,3 - App Redesigns,flow-screen,Home screen for a language-learning app
-333,2027-10-12,67,3 - App Redesigns,flow-screen,Detail / core screen for a language-learning app
-334,2027-10-13,67,3 - App Redesigns,flow-screen,Search or filter screen for a language-learning app
-335,2027-10-14,67,3 - App Redesigns,flow-screen,Checkout / final-action screen for a language-learning app
-336,2027-10-15,68,3 - App Redesigns,flow-screen,Onboarding screen for a habit tracker
-337,2027-10-18,68,3 - App Redesigns,flow-screen,Home screen for a habit tracker
-338,2027-10-19,68,3 - App Redesigns,flow-screen,Detail / core screen for a habit tracker
-339,2027-10-20,68,3 - App Redesigns,flow-screen,Search or filter screen for a habit tracker
-340,2027-10-21,68,3 - App Redesigns,flow-screen,Checkout / final-action screen for a habit tracker
-341,2027-10-22,69,3 - App Redesigns,flow-screen,Onboarding screen for a freelance marketplace
-342,2027-10-25,69,3 - App Redesigns,flow-screen,Home screen for a freelance marketplace
-343,2027-10-26,69,3 - App Redesigns,flow-screen,Detail / core screen for a freelance marketplace
-344,2027-10-27,69,3 - App Redesigns,flow-screen,Search or filter screen for a freelance marketplace
-345,2027-10-28,69,3 - App Redesigns,flow-screen,Checkout / final-action screen for a freelance marketplace
-346,2027-10-29,70,3 - App Redesigns,flow-screen,Onboarding screen for a used-goods marketplace
-347,2027-11-01,70,3 - App Redesigns,flow-screen,Home screen for a used-goods marketplace
-348,2027-11-02,70,3 - App Redesigns,flow-screen,Detail / core screen for a used-goods marketplace
-349,2027-11-03,70,3 - App Redesigns,flow-screen,Search or filter screen for a used-goods marketplace
-350,2027-11-04,70,3 - App Redesigns,flow-screen,Checkout / final-action screen for a used-goods marketplace
-351,2027-11-05,71,3 - App Redesigns,flow-screen,Onboarding screen for a cab-sharing app
-352,2027-11-08,71,3 - App Redesigns,flow-screen,Home screen for a cab-sharing app
-353,2027-11-09,71,3 - App Redesigns,flow-screen,Detail / core screen for a cab-sharing app
-354,2027-11-10,71,3 - App Redesigns,flow-screen,Search or filter screen for a cab-sharing app
-355,2027-11-11,71,3 - App Redesigns,flow-screen,Checkout / final-action screen for a cab-sharing app
-356,2027-11-12,72,3 - App Redesigns,flow-screen,Onboarding screen for a doctor appointment app
-357,2027-11-15,72,3 - App Redesigns,flow-screen,Home screen for a doctor appointment app
-358,2027-11-16,72,3 - App Redesigns,flow-screen,Detail / core screen for a doctor appointment app
-359,2027-11-17,72,3 - App Redesigns,flow-screen,Search or filter screen for a doctor appointment app
-360,2027-11-18,72,3 - App Redesigns,flow-screen,Checkout / final-action screen for a doctor appointment app
-361,2027-11-19,73,3 - App Redesigns,flow-screen,Onboarding screen for a pharmacy delivery app
-362,2027-11-22,73,3 - App Redesigns,flow-screen,Home screen for a pharmacy delivery app
-363,2027-11-23,73,3 - App Redesigns,flow-screen,Detail / core screen for a pharmacy delivery app
-364,2027-11-24,73,3 - App Redesigns,flow-screen,Search or filter screen for a pharmacy delivery app
-365,2027-11-25,73,3 - App Redesigns,flow-screen,Checkout / final-action screen for a pharmacy delivery app
-366,2027-11-26,74,3 - App Redesigns,flow-screen,Onboarding screen for a fitness class booking app
-367,2027-11-29,74,3 - App Redesigns,flow-screen,Home screen for a fitness class booking app
-368,2027-11-30,74,3 - App Redesigns,flow-screen,Detail / core screen for a fitness class booking app
-369,2027-12-01,74,3 - App Redesigns,flow-screen,Search or filter screen for a fitness class booking app
-370,2027-12-02,74,3 - App Redesigns,flow-screen,Checkout / final-action screen for a fitness class booking app
-371,2027-12-03,75,3 - App Redesigns,flow-screen,Onboarding screen for an event ticketing app
-372,2027-12-06,75,3 - App Redesigns,flow-screen,Home screen for an event ticketing app
-373,2027-12-07,75,3 - App Redesigns,flow-screen,Detail / core screen for an event ticketing app
-374,2027-12-08,75,3 - App Redesigns,flow-screen,Search or filter screen for an event ticketing app
-375,2027-12-09,75,3 - App Redesigns,flow-screen,Checkout / final-action screen for an event ticketing app
-376,2027-12-10,76,3 - App Redesigns,flow-screen,Onboarding screen for a movie ticket booking app
-377,2027-12-13,76,3 - App Redesigns,flow-screen,Home screen for a movie ticket booking app
-378,2027-12-14,76,3 - App Redesigns,flow-screen,Detail / core screen for a movie ticket booking app
-379,2027-12-15,76,3 - App Redesigns,flow-screen,Search or filter screen for a movie ticket booking app
-380,2027-12-16,76,3 - App Redesigns,flow-screen,Checkout / final-action screen for a movie ticket booking app
-381,2027-12-17,77,3 - App Redesigns,flow-screen,Onboarding screen for a food ordering app
-382,2027-12-20,77,3 - App Redesigns,flow-screen,Home screen for a food ordering app
-383,2027-12-21,77,3 - App Redesigns,flow-screen,Detail / core screen for a food ordering app
-384,2027-12-22,77,3 - App Redesigns,flow-screen,Search or filter screen for a food ordering app
-385,2027-12-23,77,3 - App Redesigns,flow-screen,Checkout / final-action screen for a food ordering app
-386,2027-12-24,78,3 - App Redesigns,flow-screen,Onboarding screen for a hotel booking app
-387,2027-12-27,78,3 - App Redesigns,flow-screen,Home screen for a hotel booking app
-388,2027-12-28,78,3 - App Redesigns,flow-screen,Detail / core screen for a hotel booking app
-389,2027-12-29,78,3 - App Redesigns,flow-screen,Search or filter screen for a hotel booking app
-390,2027-12-30,78,3 - App Redesigns,flow-screen,Checkout / final-action screen for a hotel booking app
-391,2027-12-31,79,3 - App Redesigns,flow-screen,Onboarding screen for a car rental app
-392,2028-01-03,79,3 - App Redesigns,flow-screen,Home screen for a car rental app
-393,2028-01-04,79,3 - App Redesigns,flow-screen,Detail / core screen for a car rental app
-394,2028-01-05,79,3 - App Redesigns,flow-screen,Search or filter screen for a car rental app
-395,2028-01-06,79,3 - App Redesigns,flow-screen,Checkout / final-action screen for a car rental app
-396,2028-01-07,80,3 - App Redesigns,flow-screen,Onboarding screen for a coworking space app
-397,2028-01-10,80,3 - App Redesigns,flow-screen,Home screen for a coworking space app
-398,2028-01-11,80,3 - App Redesigns,flow-screen,Detail / core screen for a coworking space app
-399,2028-01-12,80,3 - App Redesigns,flow-screen,Search or filter screen for a coworking space app
-400,2028-01-13,80,3 - App Redesigns,flow-screen,Checkout / final-action screen for a coworking space app
-401,2028-01-14,81,3 - App Redesigns,flow-screen,Onboarding screen for a pet care app
-402,2028-01-17,81,3 - App Redesigns,flow-screen,Home screen for a pet care app
-403,2028-01-18,81,3 - App Redesigns,flow-screen,Detail / core screen for a pet care app
-404,2028-01-19,81,3 - App Redesigns,flow-screen,Search or filter screen for a pet care app
-405,2028-01-20,81,3 - App Redesigns,flow-screen,Checkout / final-action screen for a pet care app
-406,2028-01-21,82,3 - App Redesigns,flow-screen,Onboarding screen for a plant care app
-407,2028-01-24,82,3 - App Redesigns,flow-screen,Home screen for a plant care app
-408,2028-01-25,82,3 - App Redesigns,flow-screen,Detail / core screen for a plant care app
-409,2028-01-26,82,3 - App Redesigns,flow-screen,Search or filter screen for a plant care app
-410,2028-01-27,82,3 - App Redesigns,flow-screen,Checkout / final-action screen for a plant care app
-411,2028-01-28,83,3 - App Redesigns,flow-screen,Onboarding screen for a recipe app
-412,2028-01-31,83,3 - App Redesigns,flow-screen,Home screen for a recipe app
-413,2028-02-01,83,3 - App Redesigns,flow-screen,Detail / core screen for a recipe app
-414,2028-02-02,83,3 - App Redesigns,flow-screen,Search or filter screen for a recipe app
-415,2028-02-03,83,3 - App Redesigns,flow-screen,Checkout / final-action screen for a recipe app
-416,2028-02-04,84,3 - App Redesigns,flow-screen,Onboarding screen for a personal finance dashboard
-417,2028-02-07,84,3 - App Redesigns,flow-screen,Home screen for a personal finance dashboard
-418,2028-02-08,84,3 - App Redesigns,flow-screen,Detail / core screen for a personal finance dashboard
-419,2028-02-09,84,3 - App Redesigns,flow-screen,Search or filter screen for a personal finance dashboard
-420,2028-02-10,84,3 - App Redesigns,flow-screen,Checkout / final-action screen for a personal finance dashboard
-421,2028-02-11,85,3 - App Redesigns,flow-screen,Onboarding screen for a crypto portfolio tracker
-422,2028-02-14,85,3 - App Redesigns,flow-screen,Home screen for a crypto portfolio tracker
-423,2028-02-15,85,3 - App Redesigns,flow-screen,Detail / core screen for a crypto portfolio tracker
-424,2028-02-16,85,3 - App Redesigns,flow-screen,Search or filter screen for a crypto portfolio tracker
-425,2028-02-17,85,3 - App Redesigns,flow-screen,Checkout / final-action screen for a crypto portfolio tracker
-426,2028-02-18,86,3 - App Redesigns,flow-screen,Onboarding screen for a stock trading app
-427,2028-02-21,86,3 - App Redesigns,flow-screen,Home screen for a stock trading app
-428,2028-02-22,86,3 - App Redesigns,flow-screen,Detail / core screen for a stock trading app
-429,2028-02-23,86,3 - App Redesigns,flow-screen,Search or filter screen for a stock trading app
-430,2028-02-24,86,3 - App Redesigns,flow-screen,Checkout / final-action screen for a stock trading app
-431,2028-02-25,87,3 - App Redesigns,flow-screen,Onboarding screen for a news aggregator app
-432,2028-02-28,87,3 - App Redesigns,flow-screen,Home screen for a news aggregator app
-433,2028-02-29,87,3 - App Redesigns,flow-screen,Detail / core screen for a news aggregator app
-434,2028-03-01,87,3 - App Redesigns,flow-screen,Search or filter screen for a news aggregator app
-435,2028-03-02,87,3 - App Redesigns,flow-screen,Checkout / final-action screen for a news aggregator app
-436,2028-03-03,88,3 - App Redesigns,flow-screen,Onboarding screen for a podcast app
-437,2028-03-06,88,3 - App Redesigns,flow-screen,Home screen for a podcast app
-438,2028-03-07,88,3 - App Redesigns,flow-screen,Detail / core screen for a podcast app
-439,2028-03-08,88,3 - App Redesigns,flow-screen,Search or filter screen for a podcast app
-440,2028-03-09,88,3 - App Redesigns,flow-screen,Checkout / final-action screen for a podcast app
-441,2028-03-10,89,3 - App Redesigns,flow-screen,Onboarding screen for a fantasy sports app
-442,2028-03-13,89,3 - App Redesigns,flow-screen,Home screen for a fantasy sports app
-443,2028-03-14,89,3 - App Redesigns,flow-screen,Detail / core screen for a fantasy sports app
-444,2028-03-15,89,3 - App Redesigns,flow-screen,Search or filter screen for a fantasy sports app
-445,2028-03-16,89,3 - App Redesigns,flow-screen,Checkout / final-action screen for a fantasy sports app
-446,2028-03-17,90,3 - App Redesigns,flow-screen,Onboarding screen for a volunteer / NGO matching app
-447,2028-03-20,90,3 - App Redesigns,flow-screen,Home screen for a volunteer / NGO matching app
-448,2028-03-21,90,3 - App Redesigns,flow-screen,Detail / core screen for a volunteer / NGO matching app
-449,2028-03-22,90,3 - App Redesigns,flow-screen,Search or filter screen for a volunteer / NGO matching app
-450,2028-03-23,90,3 - App Redesigns,flow-screen,Checkout / final-action screen for a volunteer / NGO matching app
-451,2028-03-24,91,4 - Case Studies,case-study-day1-research,Case study start: Redesign a real app you use daily (identify 3 UX problems first)
-452,2028-03-27,91,4 - Case Studies,case-study-day2-wireframe,Case study continue: Redesign a real app you use daily (identify 3 UX problems first) (wireframes + flows)
-453,2028-03-28,91,4 - Case Studies,case-study-day3-hifi,Case study continue: Redesign a real app you use daily (identify 3 UX problems first) (high-fidelity screens)
-454,2028-03-29,91,4 - Case Studies,case-study-day4-polish,Case study continue: Redesign a real app you use daily (identify 3 UX problems first) (prototype + polish)
-455,2028-03-30,91,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Redesign a real app you use daily (identify 3 UX problems first) (write-up + publish)
-456,2028-03-31,92,4 - Case Studies,case-study-day1-research,Case study start: Design a full onboarding + core-flow case study for an original app idea
-457,2028-04-03,92,4 - Case Studies,case-study-day2-wireframe,Case study continue: Design a full onboarding + core-flow case study for an original app idea (wireframes + flows)
-458,2028-04-04,92,4 - Case Studies,case-study-day3-hifi,Case study continue: Design a full onboarding + core-flow case study for an original app idea (high-fidelity screens)
-459,2028-04-05,92,4 - Case Studies,case-study-day4-polish,Case study continue: Design a full onboarding + core-flow case study for an original app idea (prototype + polish)
-460,2028-04-06,92,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Design a full onboarding + core-flow case study for an original app idea (write-up + publish)
-461,2028-04-07,93,4 - Case Studies,case-study-day1-research,Case study start: Accessibility-focused redesign of an existing screen (WCAG AA pass)
-462,2028-04-10,93,4 - Case Studies,case-study-day2-wireframe,Case study continue: Accessibility-focused redesign of an existing screen (WCAG AA pass) (wireframes + flows)
-463,2028-04-11,93,4 - Case Studies,case-study-day3-hifi,Case study continue: Accessibility-focused redesign of an existing screen (WCAG AA pass) (high-fidelity screens)
-464,2028-04-12,93,4 - Case Studies,case-study-day4-polish,Case study continue: Accessibility-focused redesign of an existing screen (WCAG AA pass) (prototype + polish)
-465,2028-04-13,93,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Accessibility-focused redesign of an existing screen (WCAG AA pass) (write-up + publish)
-466,2028-04-14,94,4 - Case Studies,case-study-day1-research,"Case study start: Design system starter kit: typography, color, spacing, 10 core components"
-467,2028-04-17,94,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Design system starter kit: typography, color, spacing, 10 core components (wireframes + flows)"
-468,2028-04-18,94,4 - Case Studies,case-study-day3-hifi,"Case study continue: Design system starter kit: typography, color, spacing, 10 core components (high-fidelity screens)"
-469,2028-04-19,94,4 - Case Studies,case-study-day4-polish,"Case study continue: Design system starter kit: typography, color, spacing, 10 core components (prototype + polish)"
-470,2028-04-20,94,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Design system starter kit: typography, color, spacing, 10 core components (write-up + publish)"
-471,2028-04-21,95,4 - Case Studies,case-study-day1-research,Case study start: End-to-end checkout flow redesign with A/B test rationale
-472,2028-04-24,95,4 - Case Studies,case-study-day2-wireframe,Case study continue: End-to-end checkout flow redesign with A/B test rationale (wireframes + flows)
-473,2028-04-25,95,4 - Case Studies,case-study-day3-hifi,Case study continue: End-to-end checkout flow redesign with A/B test rationale (high-fidelity screens)
-474,2028-04-26,95,4 - Case Studies,case-study-day4-polish,Case study continue: End-to-end checkout flow redesign with A/B test rationale (prototype + polish)
-475,2028-04-27,95,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: End-to-end checkout flow redesign with A/B test rationale (write-up + publish)
-476,2028-04-28,96,4 - Case Studies,case-study-day1-research,Case study start: Mobile-to-desktop responsive redesign of a real product
-477,2028-05-01,96,4 - Case Studies,case-study-day2-wireframe,Case study continue: Mobile-to-desktop responsive redesign of a real product (wireframes + flows)
-478,2028-05-02,96,4 - Case Studies,case-study-day3-hifi,Case study continue: Mobile-to-desktop responsive redesign of a real product (high-fidelity screens)
-479,2028-05-03,96,4 - Case Studies,case-study-day4-polish,Case study continue: Mobile-to-desktop responsive redesign of a real product (prototype + polish)
-480,2028-05-04,96,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Mobile-to-desktop responsive redesign of a real product (write-up + publish)
-481,2028-05-05,97,4 - Case Studies,case-study-day1-research,Case study start: Dark mode + light mode full theming case study
-482,2028-05-08,97,4 - Case Studies,case-study-day2-wireframe,Case study continue: Dark mode + light mode full theming case study (wireframes + flows)
-483,2028-05-09,97,4 - Case Studies,case-study-day3-hifi,Case study continue: Dark mode + light mode full theming case study (high-fidelity screens)
-484,2028-05-10,97,4 - Case Studies,case-study-day4-polish,Case study continue: Dark mode + light mode full theming case study (prototype + polish)
-485,2028-05-11,97,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Dark mode + light mode full theming case study (write-up + publish)
-486,2028-05-12,98,4 - Case Studies,case-study-day1-research,Case study start: Data-heavy dashboard redesign with a clear information hierarchy
-487,2028-05-15,98,4 - Case Studies,case-study-day2-wireframe,Case study continue: Data-heavy dashboard redesign with a clear information hierarchy (wireframes + flows)
-488,2028-05-16,98,4 - Case Studies,case-study-day3-hifi,Case study continue: Data-heavy dashboard redesign with a clear information hierarchy (high-fidelity screens)
-489,2028-05-17,98,4 - Case Studies,case-study-day4-polish,Case study continue: Data-heavy dashboard redesign with a clear information hierarchy (prototype + polish)
-490,2028-05-18,98,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Data-heavy dashboard redesign with a clear information hierarchy (write-up + publish)
-491,2028-05-19,99,4 - Case Studies,case-study-day1-research,Case study start: Zero-to-one concept: design an app for a problem in your own campus/city
-492,2028-05-22,99,4 - Case Studies,case-study-day2-wireframe,Case study continue: Zero-to-one concept: design an app for a problem in your own campus/city (wireframes + flows)
-493,2028-05-23,99,4 - Case Studies,case-study-day3-hifi,Case study continue: Zero-to-one concept: design an app for a problem in your own campus/city (high-fidelity screens)
-494,2028-05-24,99,4 - Case Studies,case-study-day4-polish,Case study continue: Zero-to-one concept: design an app for a problem in your own campus/city (prototype + polish)
-495,2028-05-25,99,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Zero-to-one concept: design an app for a problem in your own campus/city (write-up + publish)
-496,2028-05-26,100,4 - Case Studies,case-study-day1-research,"Case study start: Micro-interaction / motion case study (loading, transitions, feedback states)"
-497,2028-05-29,100,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Micro-interaction / motion case study (loading, transitions, feedback states) (wireframes + flows)"
-498,2028-05-30,100,4 - Case Studies,case-study-day3-hifi,"Case study continue: Micro-interaction / motion case study (loading, transitions, feedback states) (high-fidelity screens)"
-499,2028-05-31,100,4 - Case Studies,case-study-day4-polish,"Case study continue: Micro-interaction / motion case study (loading, transitions, feedback states) (prototype + polish)"
-500,2028-06-01,100,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Micro-interaction / motion case study (loading, transitions, feedback states) (write-up + publish)"
-501,2028-06-02,101,4 - Case Studies,case-study-day1-research,Case study start: Design critique + redo: pick a poorly-rated app and fix its top complaint
-502,2028-06-05,101,4 - Case Studies,case-study-day2-wireframe,Case study continue: Design critique + redo: pick a poorly-rated app and fix its top complaint (wireframes + flows)
-503,2028-06-06,101,4 - Case Studies,case-study-day3-hifi,Case study continue: Design critique + redo: pick a poorly-rated app and fix its top complaint (high-fidelity screens)
-504,2028-06-07,101,4 - Case Studies,case-study-day4-polish,Case study continue: Design critique + redo: pick a poorly-rated app and fix its top complaint (prototype + polish)
-505,2028-06-08,101,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Design critique + redo: pick a poorly-rated app and fix its top complaint (write-up + publish)
-506,2028-06-09,102,4 - Case Studies,case-study-day1-research,"Case study start: Collaborative feature design: comments, sharing, or real-time co-editing"
-507,2028-06-12,102,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Collaborative feature design: comments, sharing, or real-time co-editing (wireframes + flows)"
-508,2028-06-13,102,4 - Case Studies,case-study-day3-hifi,"Case study continue: Collaborative feature design: comments, sharing, or real-time co-editing (high-fidelity screens)"
-509,2028-06-14,102,4 - Case Studies,case-study-day4-polish,"Case study continue: Collaborative feature design: comments, sharing, or real-time co-editing (prototype + polish)"
-510,2028-06-15,102,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Collaborative feature design: comments, sharing, or real-time co-editing (write-up + publish)"
-511,2028-06-16,103,4 - Case Studies,case-study-day1-research,Case study start: AI-feature integration case study (e.g. add an AI assistant to an existing app)
-512,2028-06-19,103,4 - Case Studies,case-study-day2-wireframe,Case study continue: AI-feature integration case study (e.g. add an AI assistant to an existing app) (wireframes + flows)
-513,2028-06-20,103,4 - Case Studies,case-study-day3-hifi,Case study continue: AI-feature integration case study (e.g. add an AI assistant to an existing app) (high-fidelity screens)
-514,2028-06-21,103,4 - Case Studies,case-study-day4-polish,Case study continue: AI-feature integration case study (e.g. add an AI assistant to an existing app) (prototype + polish)
-515,2028-06-22,103,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: AI-feature integration case study (e.g. add an AI assistant to an existing app) (write-up + publish)
-516,2028-06-23,104,4 - Case Studies,case-study-day1-research,"Case study start: Capstone: your strongest, fully-polished, presentation-ready case study"
-517,2028-06-26,104,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Capstone: your strongest, fully-polished, presentation-ready case study (wireframes + flows)"
-518,2028-06-27,104,4 - Case Studies,case-study-day3-hifi,"Case study continue: Capstone: your strongest, fully-polished, presentation-ready case study (high-fidelity screens)"
-519,2028-06-28,104,4 - Case Studies,case-study-day4-polish,"Case study continue: Capstone: your strongest, fully-polished, presentation-ready case study (prototype + polish)"
-520,2028-06-29,104,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Capstone: your strongest, fully-polished, presentation-ready case study (write-up + publish)"
+84,2026-10-29,17,1 - Fundamentals,single-screen,Flight booking - search screen
+85,2026-10-30,17,1 - Fundamentals,single-screen,Flight booking - seat selection
+86,2026-11-02,18,1 - Fundamentals,single-screen,Hotel listing screen
+87,2026-11-03,18,1 - Fundamentals,single-screen,Hotel detail / gallery screen
+88,2026-11-04,18,1 - Fundamentals,single-screen,Travel itinerary screen
+89,2026-11-05,18,1 - Fundamentals,single-screen,Boarding pass screen
+90,2026-11-06,18,1 - Fundamentals,single-screen,Job listing screen
+91,2026-11-09,19,1 - Fundamentals,single-screen,Job application form
+92,2026-11-10,19,1 - Fundamentals,single-screen,Resume upload screen
+93,2026-11-11,19,1 - Fundamentals,single-screen,Interview scheduler screen
+94,2026-11-12,19,1 - Fundamentals,single-screen,Course catalog screen
+95,2026-11-13,19,1 - Fundamentals,single-screen,Course detail / syllabus screen
+96,2026-11-16,20,1 - Fundamentals,single-screen,Video lesson player screen
+97,2026-11-17,20,1 - Fundamentals,single-screen,Quiz / assessment screen
+98,2026-11-18,20,1 - Fundamentals,single-screen,Certificate download screen
+99,2026-11-19,20,1 - Fundamentals,single-screen,Team / org directory screen
+100,2026-11-20,20,1 - Fundamentals,single-screen,Kanban board screen
+101,2026-11-23,21,2 - Patterns & Systems,pattern,Design a empty state for a fintech app
+102,2026-11-24,21,2 - Patterns & Systems,pattern,Design a data table with sorting for a fintech app
+103,2026-11-25,21,2 - Patterns & Systems,pattern,Design a file uploader for a fintech app
+104,2026-11-26,21,2 - Patterns & Systems,pattern,Design a empty state for a healthtech app
+105,2026-11-27,21,2 - Patterns & Systems,pattern,Design a data table with sorting for a healthtech app
+106,2026-11-30,22,2 - Patterns & Systems,pattern,Design a file uploader for a healthtech app
+107,2026-12-01,22,2 - Patterns & Systems,pattern,Design a empty state for a edtech app
+108,2026-12-02,22,2 - Patterns & Systems,pattern,Design a data table with sorting for a edtech app
+109,2026-12-03,22,2 - Patterns & Systems,pattern,Design a file uploader for a edtech app
+110,2026-12-04,22,2 - Patterns & Systems,pattern,Design a empty state for a foodtech / delivery app
+111,2026-12-07,23,2 - Patterns & Systems,pattern,Design a data table with sorting for a foodtech / delivery app
+112,2026-12-08,23,2 - Patterns & Systems,pattern,Design a file uploader for a foodtech / delivery app
+113,2026-12-09,23,2 - Patterns & Systems,pattern,Design a empty state for a travel & hospitality app
+114,2026-12-10,23,2 - Patterns & Systems,pattern,Design a data table with sorting for a travel & hospitality app
+115,2026-12-11,23,2 - Patterns & Systems,pattern,Design a file uploader for a travel & hospitality app
+116,2026-12-14,24,2 - Patterns & Systems,pattern,Design a empty state for a e-commerce app
+117,2026-12-15,24,2 - Patterns & Systems,pattern,Design a data table with sorting for a e-commerce app
+118,2026-12-16,24,2 - Patterns & Systems,pattern,Design a file uploader for a e-commerce app
+119,2026-12-17,24,2 - Patterns & Systems,pattern,Design a empty state for a SaaS / productivity app
+120,2026-12-18,24,2 - Patterns & Systems,pattern,Design a data table with sorting for a SaaS / productivity app
+121,2026-12-21,25,2 - Patterns & Systems,pattern,Design a file uploader for a SaaS / productivity app
+122,2026-12-22,25,2 - Patterns & Systems,pattern,Design a empty state for a social / community app
+123,2026-12-23,25,2 - Patterns & Systems,pattern,Design a data table with sorting for a social / community app
+124,2026-12-24,25,2 - Patterns & Systems,pattern,Design a file uploader for a social / community app
+125,2026-12-25,25,2 - Patterns & Systems,pattern,Design a empty state for a gaming app
+126,2026-12-28,26,2 - Patterns & Systems,pattern,Design a data table with sorting for a gaming app
+127,2026-12-29,26,2 - Patterns & Systems,pattern,Design a file uploader for a gaming app
+128,2026-12-30,26,2 - Patterns & Systems,pattern,Design a empty state for a real estate app
+129,2026-12-31,26,2 - Patterns & Systems,pattern,Design a data table with sorting for a real estate app
+130,2027-01-01,26,2 - Patterns & Systems,pattern,Design a file uploader for a real estate app
+131,2027-01-04,27,2 - Patterns & Systems,pattern,Design a onboarding carousel for a fintech app
+132,2027-01-05,27,2 - Patterns & Systems,pattern,Design a card grid for a fintech app
+133,2027-01-06,27,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a fintech app
+134,2027-01-07,27,2 - Patterns & Systems,pattern,Design a onboarding carousel for a healthtech app
+135,2027-01-08,27,2 - Patterns & Systems,pattern,Design a card grid for a healthtech app
+136,2027-01-11,28,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a healthtech app
+137,2027-01-12,28,2 - Patterns & Systems,pattern,Design a onboarding carousel for a edtech app
+138,2027-01-13,28,2 - Patterns & Systems,pattern,Design a card grid for a edtech app
+139,2027-01-14,28,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a edtech app
+140,2027-01-15,28,2 - Patterns & Systems,pattern,Design a onboarding carousel for a foodtech / delivery app
+141,2027-01-18,29,2 - Patterns & Systems,pattern,Design a card grid for a foodtech / delivery app
+142,2027-01-19,29,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a foodtech / delivery app
+143,2027-01-20,29,2 - Patterns & Systems,pattern,Design a onboarding carousel for a travel & hospitality app
+144,2027-01-21,29,2 - Patterns & Systems,pattern,Design a card grid for a travel & hospitality app
+145,2027-01-22,29,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a travel & hospitality app
+146,2027-01-25,30,2 - Patterns & Systems,pattern,Design a onboarding carousel for a e-commerce app
+147,2027-01-26,30,2 - Patterns & Systems,pattern,Design a card grid for a e-commerce app
+148,2027-01-27,30,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a e-commerce app
+149,2027-01-28,30,2 - Patterns & Systems,pattern,Design a onboarding carousel for a SaaS / productivity app
+150,2027-01-29,30,2 - Patterns & Systems,pattern,Design a card grid for a SaaS / productivity app
+151,2027-02-01,31,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a SaaS / productivity app
+152,2027-02-02,31,2 - Patterns & Systems,pattern,Design a onboarding carousel for a social / community app
+153,2027-02-03,31,2 - Patterns & Systems,pattern,Design a card grid for a social / community app
+154,2027-02-04,31,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a social / community app
+155,2027-02-05,31,2 - Patterns & Systems,pattern,Design a onboarding carousel for a gaming app
+156,2027-02-08,32,2 - Patterns & Systems,pattern,Design a card grid for a gaming app
+157,2027-02-09,32,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a gaming app
+158,2027-02-10,32,2 - Patterns & Systems,pattern,Design a onboarding carousel for a real estate app
+159,2027-02-11,32,2 - Patterns & Systems,pattern,Design a card grid for a real estate app
+160,2027-02-12,32,2 - Patterns & Systems,pattern,Design a image gallery / lightbox for a real estate app
+161,2027-02-15,33,2 - Patterns & Systems,pattern,Design a notification center for a fintech app
+162,2027-02-16,33,2 - Patterns & Systems,pattern,Design a modal / dialog for a fintech app
+163,2027-02-17,33,2 - Patterns & Systems,pattern,Design a map with pins for a fintech app
+164,2027-02-18,33,2 - Patterns & Systems,pattern,Design a notification center for a healthtech app
+165,2027-02-19,33,2 - Patterns & Systems,pattern,Design a modal / dialog for a healthtech app
+166,2027-02-22,34,2 - Patterns & Systems,pattern,Design a map with pins for a healthtech app
+167,2027-02-23,34,2 - Patterns & Systems,pattern,Design a notification center for a edtech app
+168,2027-02-24,34,2 - Patterns & Systems,pattern,Design a modal / dialog for a edtech app
+169,2027-02-25,34,2 - Patterns & Systems,pattern,Design a map with pins for a edtech app
+170,2027-02-26,34,2 - Patterns & Systems,pattern,Design a notification center for a foodtech / delivery app
+171,2027-03-01,35,2 - Patterns & Systems,pattern,Design a modal / dialog for a foodtech / delivery app
+172,2027-03-02,35,2 - Patterns & Systems,pattern,Design a map with pins for a foodtech / delivery app
+173,2027-03-03,35,2 - Patterns & Systems,pattern,Design a notification center for a travel & hospitality app
+174,2027-03-04,35,2 - Patterns & Systems,pattern,Design a modal / dialog for a travel & hospitality app
+175,2027-03-05,35,2 - Patterns & Systems,pattern,Design a map with pins for a travel & hospitality app
+176,2027-03-08,36,2 - Patterns & Systems,pattern,Design a notification center for a e-commerce app
+177,2027-03-09,36,2 - Patterns & Systems,pattern,Design a modal / dialog for a e-commerce app
+178,2027-03-10,36,2 - Patterns & Systems,pattern,Design a map with pins for a e-commerce app
+179,2027-03-11,36,2 - Patterns & Systems,pattern,Design a notification center for a SaaS / productivity app
+180,2027-03-12,36,2 - Patterns & Systems,pattern,Design a modal / dialog for a SaaS / productivity app
+181,2027-03-15,37,2 - Patterns & Systems,pattern,Design a map with pins for a SaaS / productivity app
+182,2027-03-16,37,2 - Patterns & Systems,pattern,Design a notification center for a social / community app
+183,2027-03-17,37,2 - Patterns & Systems,pattern,Design a modal / dialog for a social / community app
+184,2027-03-18,37,2 - Patterns & Systems,pattern,Design a map with pins for a social / community app
+185,2027-03-19,37,2 - Patterns & Systems,pattern,Design a notification center for a gaming app
+186,2027-03-22,38,2 - Patterns & Systems,pattern,Design a modal / dialog for a gaming app
+187,2027-03-23,38,2 - Patterns & Systems,pattern,Design a map with pins for a gaming app
+188,2027-03-24,38,2 - Patterns & Systems,pattern,Design a notification center for a real estate app
+189,2027-03-25,38,2 - Patterns & Systems,pattern,Design a modal / dialog for a real estate app
+190,2027-03-26,38,2 - Patterns & Systems,pattern,Design a map with pins for a real estate app
+191,2027-03-29,39,2 - Patterns & Systems,pattern,Design a search-with-filters for a fintech app
+192,2027-03-30,39,2 - Patterns & Systems,pattern,Design a toast notification set for a fintech app
+193,2027-03-31,39,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a fintech app
+194,2027-04-01,39,2 - Patterns & Systems,pattern,Design a search-with-filters for a healthtech app
+195,2027-04-02,39,2 - Patterns & Systems,pattern,Design a toast notification set for a healthtech app
+196,2027-04-05,40,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a healthtech app
+197,2027-04-06,40,2 - Patterns & Systems,pattern,Design a search-with-filters for a edtech app
+198,2027-04-07,40,2 - Patterns & Systems,pattern,Design a toast notification set for a edtech app
+199,2027-04-08,40,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a edtech app
+200,2027-04-09,40,2 - Patterns & Systems,pattern,Design a search-with-filters for a foodtech / delivery app
+201,2027-04-12,41,2 - Patterns & Systems,pattern,Design a toast notification set for a foodtech / delivery app
+202,2027-04-13,41,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a foodtech / delivery app
+203,2027-04-14,41,2 - Patterns & Systems,pattern,Design a search-with-filters for a travel & hospitality app
+204,2027-04-15,41,2 - Patterns & Systems,pattern,Design a toast notification set for a travel & hospitality app
+205,2027-04-16,41,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a travel & hospitality app
+206,2027-04-19,42,2 - Patterns & Systems,pattern,Design a search-with-filters for a e-commerce app
+207,2027-04-20,42,2 - Patterns & Systems,pattern,Design a toast notification set for a e-commerce app
+208,2027-04-21,42,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a e-commerce app
+209,2027-04-22,42,2 - Patterns & Systems,pattern,Design a search-with-filters for a SaaS / productivity app
+210,2027-04-23,42,2 - Patterns & Systems,pattern,Design a toast notification set for a SaaS / productivity app
+211,2027-04-26,43,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a SaaS / productivity app
+212,2027-04-27,43,2 - Patterns & Systems,pattern,Design a search-with-filters for a social / community app
+213,2027-04-28,43,2 - Patterns & Systems,pattern,Design a toast notification set for a social / community app
+214,2027-04-29,43,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a social / community app
+215,2027-04-30,43,2 - Patterns & Systems,pattern,Design a search-with-filters for a gaming app
+216,2027-05-03,44,2 - Patterns & Systems,pattern,Design a toast notification set for a gaming app
+217,2027-05-04,44,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a gaming app
+218,2027-05-05,44,2 - Patterns & Systems,pattern,Design a search-with-filters for a real estate app
+219,2027-05-06,44,2 - Patterns & Systems,pattern,Design a toast notification set for a real estate app
+220,2027-05-07,44,2 - Patterns & Systems,pattern,Design a chart / analytics widget for a real estate app
+221,2027-05-10,45,2 - Patterns & Systems,pattern,Design a pricing table for a fintech app
+222,2027-05-11,45,2 - Patterns & Systems,pattern,Design a sidebar navigation for a fintech app
+223,2027-05-12,45,2 - Patterns & Systems,pattern,Design a leaderboard for a fintech app
+224,2027-05-13,45,2 - Patterns & Systems,pattern,Design a pricing table for a healthtech app
+225,2027-05-14,45,2 - Patterns & Systems,pattern,Design a sidebar navigation for a healthtech app
+226,2027-05-17,46,2 - Patterns & Systems,pattern,Design a leaderboard for a healthtech app
+227,2027-05-18,46,2 - Patterns & Systems,pattern,Design a pricing table for a edtech app
+228,2027-05-19,46,2 - Patterns & Systems,pattern,Design a sidebar navigation for a edtech app
+229,2027-05-20,46,2 - Patterns & Systems,pattern,Design a leaderboard for a edtech app
+230,2027-05-21,46,2 - Patterns & Systems,pattern,Design a pricing table for a foodtech / delivery app
+231,2027-05-24,47,2 - Patterns & Systems,pattern,Design a sidebar navigation for a foodtech / delivery app
+232,2027-05-25,47,2 - Patterns & Systems,pattern,Design a leaderboard for a foodtech / delivery app
+233,2027-05-26,47,2 - Patterns & Systems,pattern,Design a pricing table for a travel & hospitality app
+234,2027-05-27,47,2 - Patterns & Systems,pattern,Design a sidebar navigation for a travel & hospitality app
+235,2027-05-28,47,2 - Patterns & Systems,pattern,Design a leaderboard for a travel & hospitality app
+236,2027-05-31,48,2 - Patterns & Systems,pattern,Design a pricing table for a e-commerce app
+237,2027-06-01,48,2 - Patterns & Systems,pattern,Design a sidebar navigation for a e-commerce app
+238,2027-06-02,48,2 - Patterns & Systems,pattern,Design a leaderboard for a e-commerce app
+239,2027-06-03,48,2 - Patterns & Systems,pattern,Design a pricing table for a SaaS / productivity app
+240,2027-06-04,48,2 - Patterns & Systems,pattern,Design a sidebar navigation for a SaaS / productivity app
+241,2027-06-07,49,2 - Patterns & Systems,pattern,Design a leaderboard for a SaaS / productivity app
+242,2027-06-08,49,2 - Patterns & Systems,pattern,Design a pricing table for a social / community app
+243,2027-06-09,49,2 - Patterns & Systems,pattern,Design a sidebar navigation for a social / community app
+244,2027-06-10,49,2 - Patterns & Systems,pattern,Design a leaderboard for a social / community app
+245,2027-06-11,49,2 - Patterns & Systems,pattern,Design a pricing table for a gaming app
+246,2027-06-14,50,2 - Patterns & Systems,pattern,Design a sidebar navigation for a gaming app
+247,2027-06-15,50,2 - Patterns & Systems,pattern,Design a leaderboard for a gaming app
+248,2027-06-16,50,2 - Patterns & Systems,pattern,Design a pricing table for a real estate app
+249,2027-06-17,50,2 - Patterns & Systems,pattern,Design a sidebar navigation for a real estate app
+250,2027-06-18,50,2 - Patterns & Systems,pattern,Design a leaderboard for a real estate app
+251,2027-06-21,51,2 - Patterns & Systems,pattern,Design a settings page for a fintech app
+252,2027-06-22,51,2 - Patterns & Systems,pattern,Design a bottom sheet for a fintech app
+253,2027-06-23,51,2 - Patterns & Systems,pattern,Design a referral program screen for a fintech app
+254,2027-06-24,51,2 - Patterns & Systems,pattern,Design a settings page for a healthtech app
+255,2027-06-25,51,2 - Patterns & Systems,pattern,Design a bottom sheet for a healthtech app
+256,2027-06-28,52,2 - Patterns & Systems,pattern,Design a referral program screen for a healthtech app
+257,2027-06-29,52,2 - Patterns & Systems,pattern,Design a settings page for a edtech app
+258,2027-06-30,52,2 - Patterns & Systems,pattern,Design a bottom sheet for a edtech app
+259,2027-07-01,52,2 - Patterns & Systems,pattern,Design a referral program screen for a edtech app
+260,2027-07-02,52,2 - Patterns & Systems,pattern,Design a settings page for a foodtech / delivery app
+261,2027-07-05,53,2 - Patterns & Systems,pattern,Design a bottom sheet for a foodtech / delivery app
+262,2027-07-06,53,2 - Patterns & Systems,pattern,Design a referral program screen for a foodtech / delivery app
+263,2027-07-07,53,2 - Patterns & Systems,pattern,Design a settings page for a travel & hospitality app
+264,2027-07-08,53,2 - Patterns & Systems,pattern,Design a bottom sheet for a travel & hospitality app
+265,2027-07-09,53,2 - Patterns & Systems,pattern,Design a referral program screen for a travel & hospitality app
+266,2027-07-12,54,2 - Patterns & Systems,pattern,Design a settings page for a e-commerce app
+267,2027-07-13,54,2 - Patterns & Systems,pattern,Design a bottom sheet for a e-commerce app
+268,2027-07-14,54,2 - Patterns & Systems,pattern,Design a referral program screen for a e-commerce app
+269,2027-07-15,54,2 - Patterns & Systems,pattern,Design a settings page for a SaaS / productivity app
+270,2027-07-16,54,2 - Patterns & Systems,pattern,Design a bottom sheet for a SaaS / productivity app
+271,2027-07-19,55,2 - Patterns & Systems,pattern,Design a referral program screen for a SaaS / productivity app
+272,2027-07-20,55,2 - Patterns & Systems,pattern,Design a settings page for a social / community app
+273,2027-07-21,55,2 - Patterns & Systems,pattern,Design a bottom sheet for a social / community app
+274,2027-07-22,55,2 - Patterns & Systems,pattern,Design a referral program screen for a social / community app
+275,2027-07-23,55,2 - Patterns & Systems,pattern,Design a settings page for a gaming app
+276,2027-07-26,56,2 - Patterns & Systems,pattern,Design a bottom sheet for a gaming app
+277,2027-07-27,56,2 - Patterns & Systems,pattern,Design a referral program screen for a gaming app
+278,2027-07-28,56,2 - Patterns & Systems,pattern,Design a settings page for a real estate app
+279,2027-07-29,56,2 - Patterns & Systems,pattern,Design a bottom sheet for a real estate app
+280,2027-07-30,56,2 - Patterns & Systems,pattern,Design a referral program screen for a real estate app
+281,2027-08-02,57,2 - Patterns & Systems,pattern,Design a profile page for a fintech app
+282,2027-08-03,57,2 - Patterns & Systems,pattern,Design a tab navigation for a fintech app
+283,2027-08-04,57,2 - Patterns & Systems,pattern,Design a subscription upsell for a fintech app
+284,2027-08-05,57,2 - Patterns & Systems,pattern,Design a profile page for a healthtech app
+285,2027-08-06,57,2 - Patterns & Systems,pattern,Design a tab navigation for a healthtech app
+286,2027-08-09,58,2 - Patterns & Systems,pattern,Design a subscription upsell for a healthtech app
+287,2027-08-10,58,2 - Patterns & Systems,pattern,Design a profile page for a edtech app
+288,2027-08-11,58,2 - Patterns & Systems,pattern,Design a tab navigation for a edtech app
+289,2027-08-12,58,2 - Patterns & Systems,pattern,Design a subscription upsell for a edtech app
+290,2027-08-13,58,2 - Patterns & Systems,pattern,Design a profile page for a foodtech / delivery app
+291,2027-08-16,59,2 - Patterns & Systems,pattern,Design a tab navigation for a foodtech / delivery app
+292,2027-08-17,59,2 - Patterns & Systems,pattern,Design a subscription upsell for a foodtech / delivery app
+293,2027-08-18,59,2 - Patterns & Systems,pattern,Design a profile page for a travel & hospitality app
+294,2027-08-19,59,2 - Patterns & Systems,pattern,Design a tab navigation for a travel & hospitality app
+295,2027-08-20,59,2 - Patterns & Systems,pattern,Design a subscription upsell for a travel & hospitality app
+296,2027-08-23,60,2 - Patterns & Systems,pattern,Design a profile page for a e-commerce app
+297,2027-08-24,60,2 - Patterns & Systems,pattern,Design a tab navigation for a e-commerce app
+298,2027-08-25,60,2 - Patterns & Systems,pattern,Design a subscription upsell for a e-commerce app
+299,2027-08-26,60,2 - Patterns & Systems,pattern,Design a profile page for a SaaS / productivity app
+300,2027-08-27,60,2 - Patterns & Systems,pattern,Design a tab navigation for a SaaS / productivity app
+301,2027-08-30,61,3 - App Redesigns,flow-screen,Onboarding screen for a bus/metro ticketing app
+302,2027-08-31,61,3 - App Redesigns,flow-screen,Home screen for a bus/metro ticketing app
+303,2027-09-01,61,3 - App Redesigns,flow-screen,Detail / core screen for a bus/metro ticketing app
+304,2027-09-02,61,3 - App Redesigns,flow-screen,Search or filter screen for a bus/metro ticketing app
+305,2027-09-03,61,3 - App Redesigns,flow-screen,Checkout / final-action screen for a bus/metro ticketing app
+306,2027-09-06,62,3 - App Redesigns,flow-screen,Onboarding screen for a local grocery delivery app
+307,2027-09-07,62,3 - App Redesigns,flow-screen,Home screen for a local grocery delivery app
+308,2027-09-08,62,3 - App Redesigns,flow-screen,Detail / core screen for a local grocery delivery app
+309,2027-09-09,62,3 - App Redesigns,flow-screen,Search or filter screen for a local grocery delivery app
+310,2027-09-10,62,3 - App Redesigns,flow-screen,Checkout / final-action screen for a local grocery delivery app
+311,2027-09-13,63,3 - App Redesigns,flow-screen,Onboarding screen for a college portal
+312,2027-09-14,63,3 - App Redesigns,flow-screen,Home screen for a college portal
+313,2027-09-15,63,3 - App Redesigns,flow-screen,Detail / core screen for a college portal
+314,2027-09-16,63,3 - App Redesigns,flow-screen,Search or filter screen for a college portal
+315,2027-09-17,63,3 - App Redesigns,flow-screen,Checkout / final-action screen for a college portal
+316,2027-09-20,64,3 - App Redesigns,flow-screen,Onboarding screen for a job-search app
+317,2027-09-21,64,3 - App Redesigns,flow-screen,Home screen for a job-search app
+318,2027-09-22,64,3 - App Redesigns,flow-screen,Detail / core screen for a job-search app
+319,2027-09-23,64,3 - App Redesigns,flow-screen,Search or filter screen for a job-search app
+320,2027-09-24,64,3 - App Redesigns,flow-screen,Checkout / final-action screen for a job-search app
+321,2027-09-27,65,3 - App Redesigns,flow-screen,Onboarding screen for a note-taking app
+322,2027-09-28,65,3 - App Redesigns,flow-screen,Home screen for a note-taking app
+323,2027-09-29,65,3 - App Redesigns,flow-screen,Detail / core screen for a note-taking app
+324,2027-09-30,65,3 - App Redesigns,flow-screen,Search or filter screen for a note-taking app
+325,2027-10-01,65,3 - App Redesigns,flow-screen,Checkout / final-action screen for a note-taking app
+326,2027-10-04,66,3 - App Redesigns,flow-screen,Onboarding screen for a budgeting app
+327,2027-10-05,66,3 - App Redesigns,flow-screen,Home screen for a budgeting app
+328,2027-10-06,66,3 - App Redesigns,flow-screen,Detail / core screen for a budgeting app
+329,2027-10-07,66,3 - App Redesigns,flow-screen,Search or filter screen for a budgeting app
+330,2027-10-08,66,3 - App Redesigns,flow-screen,Checkout / final-action screen for a budgeting app
+331,2027-10-11,67,3 - App Redesigns,flow-screen,Onboarding screen for a language-learning app
+332,2027-10-12,67,3 - App Redesigns,flow-screen,Home screen for a language-learning app
+333,2027-10-13,67,3 - App Redesigns,flow-screen,Detail / core screen for a language-learning app
+334,2027-10-14,67,3 - App Redesigns,flow-screen,Search or filter screen for a language-learning app
+335,2027-10-15,67,3 - App Redesigns,flow-screen,Checkout / final-action screen for a language-learning app
+336,2027-10-18,68,3 - App Redesigns,flow-screen,Onboarding screen for a habit tracker
+337,2027-10-19,68,3 - App Redesigns,flow-screen,Home screen for a habit tracker
+338,2027-10-20,68,3 - App Redesigns,flow-screen,Detail / core screen for a habit tracker
+339,2027-10-21,68,3 - App Redesigns,flow-screen,Search or filter screen for a habit tracker
+340,2027-10-22,68,3 - App Redesigns,flow-screen,Checkout / final-action screen for a habit tracker
+341,2027-10-25,69,3 - App Redesigns,flow-screen,Onboarding screen for a freelance marketplace
+342,2027-10-26,69,3 - App Redesigns,flow-screen,Home screen for a freelance marketplace
+343,2027-10-27,69,3 - App Redesigns,flow-screen,Detail / core screen for a freelance marketplace
+344,2027-10-28,69,3 - App Redesigns,flow-screen,Search or filter screen for a freelance marketplace
+345,2027-10-29,69,3 - App Redesigns,flow-screen,Checkout / final-action screen for a freelance marketplace
+346,2027-11-01,70,3 - App Redesigns,flow-screen,Onboarding screen for a used-goods marketplace
+347,2027-11-02,70,3 - App Redesigns,flow-screen,Home screen for a used-goods marketplace
+348,2027-11-03,70,3 - App Redesigns,flow-screen,Detail / core screen for a used-goods marketplace
+349,2027-11-04,70,3 - App Redesigns,flow-screen,Search or filter screen for a used-goods marketplace
+350,2027-11-05,70,3 - App Redesigns,flow-screen,Checkout / final-action screen for a used-goods marketplace
+351,2027-11-08,71,3 - App Redesigns,flow-screen,Onboarding screen for a cab-sharing app
+352,2027-11-09,71,3 - App Redesigns,flow-screen,Home screen for a cab-sharing app
+353,2027-11-10,71,3 - App Redesigns,flow-screen,Detail / core screen for a cab-sharing app
+354,2027-11-11,71,3 - App Redesigns,flow-screen,Search or filter screen for a cab-sharing app
+355,2027-11-12,71,3 - App Redesigns,flow-screen,Checkout / final-action screen for a cab-sharing app
+356,2027-11-15,72,3 - App Redesigns,flow-screen,Onboarding screen for a doctor appointment app
+357,2027-11-16,72,3 - App Redesigns,flow-screen,Home screen for a doctor appointment app
+358,2027-11-17,72,3 - App Redesigns,flow-screen,Detail / core screen for a doctor appointment app
+359,2027-11-18,72,3 - App Redesigns,flow-screen,Search or filter screen for a doctor appointment app
+360,2027-11-19,72,3 - App Redesigns,flow-screen,Checkout / final-action screen for a doctor appointment app
+361,2027-11-22,73,3 - App Redesigns,flow-screen,Onboarding screen for a pharmacy delivery app
+362,2027-11-23,73,3 - App Redesigns,flow-screen,Home screen for a pharmacy delivery app
+363,2027-11-24,73,3 - App Redesigns,flow-screen,Detail / core screen for a pharmacy delivery app
+364,2027-11-25,73,3 - App Redesigns,flow-screen,Search or filter screen for a pharmacy delivery app
+365,2027-11-26,73,3 - App Redesigns,flow-screen,Checkout / final-action screen for a pharmacy delivery app
+366,2027-11-29,74,3 - App Redesigns,flow-screen,Onboarding screen for a fitness class booking app
+367,2027-11-30,74,3 - App Redesigns,flow-screen,Home screen for a fitness class booking app
+368,2027-12-01,74,3 - App Redesigns,flow-screen,Detail / core screen for a fitness class booking app
+369,2027-12-02,74,3 - App Redesigns,flow-screen,Search or filter screen for a fitness class booking app
+370,2027-12-03,74,3 - App Redesigns,flow-screen,Checkout / final-action screen for a fitness class booking app
+371,2027-12-06,75,3 - App Redesigns,flow-screen,Onboarding screen for an event ticketing app
+372,2027-12-07,75,3 - App Redesigns,flow-screen,Home screen for an event ticketing app
+373,2027-12-08,75,3 - App Redesigns,flow-screen,Detail / core screen for an event ticketing app
+374,2027-12-09,75,3 - App Redesigns,flow-screen,Search or filter screen for an event ticketing app
+375,2027-12-10,75,3 - App Redesigns,flow-screen,Checkout / final-action screen for an event ticketing app
+376,2027-12-13,76,3 - App Redesigns,flow-screen,Onboarding screen for a movie ticket booking app
+377,2027-12-14,76,3 - App Redesigns,flow-screen,Home screen for a movie ticket booking app
+378,2027-12-15,76,3 - App Redesigns,flow-screen,Detail / core screen for a movie ticket booking app
+379,2027-12-16,76,3 - App Redesigns,flow-screen,Search or filter screen for a movie ticket booking app
+380,2027-12-17,76,3 - App Redesigns,flow-screen,Checkout / final-action screen for a movie ticket booking app
+381,2027-12-20,77,3 - App Redesigns,flow-screen,Onboarding screen for a food ordering app
+382,2027-12-21,77,3 - App Redesigns,flow-screen,Home screen for a food ordering app
+383,2027-12-22,77,3 - App Redesigns,flow-screen,Detail / core screen for a food ordering app
+384,2027-12-23,77,3 - App Redesigns,flow-screen,Search or filter screen for a food ordering app
+385,2027-12-24,77,3 - App Redesigns,flow-screen,Checkout / final-action screen for a food ordering app
+386,2027-12-27,78,3 - App Redesigns,flow-screen,Onboarding screen for a hotel booking app
+387,2027-12-28,78,3 - App Redesigns,flow-screen,Home screen for a hotel booking app
+388,2027-12-29,78,3 - App Redesigns,flow-screen,Detail / core screen for a hotel booking app
+389,2027-12-30,78,3 - App Redesigns,flow-screen,Search or filter screen for a hotel booking app
+390,2027-12-31,78,3 - App Redesigns,flow-screen,Checkout / final-action screen for a hotel booking app
+391,2028-01-03,79,3 - App Redesigns,flow-screen,Onboarding screen for a car rental app
+392,2028-01-04,79,3 - App Redesigns,flow-screen,Home screen for a car rental app
+393,2028-01-05,79,3 - App Redesigns,flow-screen,Detail / core screen for a car rental app
+394,2028-01-06,79,3 - App Redesigns,flow-screen,Search or filter screen for a car rental app
+395,2028-01-07,79,3 - App Redesigns,flow-screen,Checkout / final-action screen for a car rental app
+396,2028-01-10,80,3 - App Redesigns,flow-screen,Onboarding screen for a coworking space app
+397,2028-01-11,80,3 - App Redesigns,flow-screen,Home screen for a coworking space app
+398,2028-01-12,80,3 - App Redesigns,flow-screen,Detail / core screen for a coworking space app
+399,2028-01-13,80,3 - App Redesigns,flow-screen,Search or filter screen for a coworking space app
+400,2028-01-14,80,3 - App Redesigns,flow-screen,Checkout / final-action screen for a coworking space app
+401,2028-01-17,81,3 - App Redesigns,flow-screen,Onboarding screen for a pet care app
+402,2028-01-18,81,3 - App Redesigns,flow-screen,Home screen for a pet care app
+403,2028-01-19,81,3 - App Redesigns,flow-screen,Detail / core screen for a pet care app
+404,2028-01-20,81,3 - App Redesigns,flow-screen,Search or filter screen for a pet care app
+405,2028-01-21,81,3 - App Redesigns,flow-screen,Checkout / final-action screen for a pet care app
+406,2028-01-24,82,3 - App Redesigns,flow-screen,Onboarding screen for a plant care app
+407,2028-01-25,82,3 - App Redesigns,flow-screen,Home screen for a plant care app
+408,2028-01-26,82,3 - App Redesigns,flow-screen,Detail / core screen for a plant care app
+409,2028-01-27,82,3 - App Redesigns,flow-screen,Search or filter screen for a plant care app
+410,2028-01-28,82,3 - App Redesigns,flow-screen,Checkout / final-action screen for a plant care app
+411,2028-01-31,83,3 - App Redesigns,flow-screen,Onboarding screen for a recipe app
+412,2028-02-01,83,3 - App Redesigns,flow-screen,Home screen for a recipe app
+413,2028-02-02,83,3 - App Redesigns,flow-screen,Detail / core screen for a recipe app
+414,2028-02-03,83,3 - App Redesigns,flow-screen,Search or filter screen for a recipe app
+415,2028-02-04,83,3 - App Redesigns,flow-screen,Checkout / final-action screen for a recipe app
+416,2028-02-07,84,3 - App Redesigns,flow-screen,Onboarding screen for a personal finance dashboard
+417,2028-02-08,84,3 - App Redesigns,flow-screen,Home screen for a personal finance dashboard
+418,2028-02-09,84,3 - App Redesigns,flow-screen,Detail / core screen for a personal finance dashboard
+419,2028-02-10,84,3 - App Redesigns,flow-screen,Search or filter screen for a personal finance dashboard
+420,2028-02-11,84,3 - App Redesigns,flow-screen,Checkout / final-action screen for a personal finance dashboard
+421,2028-02-14,85,3 - App Redesigns,flow-screen,Onboarding screen for a crypto portfolio tracker
+422,2028-02-15,85,3 - App Redesigns,flow-screen,Home screen for a crypto portfolio tracker
+423,2028-02-16,85,3 - App Redesigns,flow-screen,Detail / core screen for a crypto portfolio tracker
+424,2028-02-17,85,3 - App Redesigns,flow-screen,Search or filter screen for a crypto portfolio tracker
+425,2028-02-18,85,3 - App Redesigns,flow-screen,Checkout / final-action screen for a crypto portfolio tracker
+426,2028-02-21,86,3 - App Redesigns,flow-screen,Onboarding screen for a stock trading app
+427,2028-02-22,86,3 - App Redesigns,flow-screen,Home screen for a stock trading app
+428,2028-02-23,86,3 - App Redesigns,flow-screen,Detail / core screen for a stock trading app
+429,2028-02-24,86,3 - App Redesigns,flow-screen,Search or filter screen for a stock trading app
+430,2028-02-25,86,3 - App Redesigns,flow-screen,Checkout / final-action screen for a stock trading app
+431,2028-02-28,87,3 - App Redesigns,flow-screen,Onboarding screen for a news aggregator app
+432,2028-02-29,87,3 - App Redesigns,flow-screen,Home screen for a news aggregator app
+433,2028-03-01,87,3 - App Redesigns,flow-screen,Detail / core screen for a news aggregator app
+434,2028-03-02,87,3 - App Redesigns,flow-screen,Search or filter screen for a news aggregator app
+435,2028-03-03,87,3 - App Redesigns,flow-screen,Checkout / final-action screen for a news aggregator app
+436,2028-03-06,88,3 - App Redesigns,flow-screen,Onboarding screen for a podcast app
+437,2028-03-07,88,3 - App Redesigns,flow-screen,Home screen for a podcast app
+438,2028-03-08,88,3 - App Redesigns,flow-screen,Detail / core screen for a podcast app
+439,2028-03-09,88,3 - App Redesigns,flow-screen,Search or filter screen for a podcast app
+440,2028-03-10,88,3 - App Redesigns,flow-screen,Checkout / final-action screen for a podcast app
+441,2028-03-13,89,3 - App Redesigns,flow-screen,Onboarding screen for a fantasy sports app
+442,2028-03-14,89,3 - App Redesigns,flow-screen,Home screen for a fantasy sports app
+443,2028-03-15,89,3 - App Redesigns,flow-screen,Detail / core screen for a fantasy sports app
+444,2028-03-16,89,3 - App Redesigns,flow-screen,Search or filter screen for a fantasy sports app
+445,2028-03-17,89,3 - App Redesigns,flow-screen,Checkout / final-action screen for a fantasy sports app
+446,2028-03-20,90,3 - App Redesigns,flow-screen,Onboarding screen for a volunteer / NGO matching app
+447,2028-03-21,90,3 - App Redesigns,flow-screen,Home screen for a volunteer / NGO matching app
+448,2028-03-22,90,3 - App Redesigns,flow-screen,Detail / core screen for a volunteer / NGO matching app
+449,2028-03-23,90,3 - App Redesigns,flow-screen,Search or filter screen for a volunteer / NGO matching app
+450,2028-03-24,90,3 - App Redesigns,flow-screen,Checkout / final-action screen for a volunteer / NGO matching app
+451,2028-03-27,91,4 - Case Studies,case-study-day1-research,Case study start: Redesign a real app you use daily (identify 3 UX problems first)
+452,2028-03-28,91,4 - Case Studies,case-study-day2-wireframe,Case study continue: Redesign a real app you use daily (identify 3 UX problems first) (wireframes + flows)
+453,2028-03-29,91,4 - Case Studies,case-study-day3-hifi,Case study continue: Redesign a real app you use daily (identify 3 UX problems first) (high-fidelity screens)
+454,2028-03-30,91,4 - Case Studies,case-study-day4-polish,Case study continue: Redesign a real app you use daily (identify 3 UX problems first) (prototype + polish)
+455,2028-03-31,91,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Redesign a real app you use daily (identify 3 UX problems first) (write-up + publish)
+456,2028-04-03,92,4 - Case Studies,case-study-day1-research,Case study start: Design a full onboarding + core-flow case study for an original app idea
+457,2028-04-04,92,4 - Case Studies,case-study-day2-wireframe,Case study continue: Design a full onboarding + core-flow case study for an original app idea (wireframes + flows)
+458,2028-04-05,92,4 - Case Studies,case-study-day3-hifi,Case study continue: Design a full onboarding + core-flow case study for an original app idea (high-fidelity screens)
+459,2028-04-06,92,4 - Case Studies,case-study-day4-polish,Case study continue: Design a full onboarding + core-flow case study for an original app idea (prototype + polish)
+460,2028-04-07,92,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Design a full onboarding + core-flow case study for an original app idea (write-up + publish)
+461,2028-04-10,93,4 - Case Studies,case-study-day1-research,Case study start: Accessibility-focused redesign of an existing screen (WCAG AA pass)
+462,2028-04-11,93,4 - Case Studies,case-study-day2-wireframe,Case study continue: Accessibility-focused redesign of an existing screen (WCAG AA pass) (wireframes + flows)
+463,2028-04-12,93,4 - Case Studies,case-study-day3-hifi,Case study continue: Accessibility-focused redesign of an existing screen (WCAG AA pass) (high-fidelity screens)
+464,2028-04-13,93,4 - Case Studies,case-study-day4-polish,Case study continue: Accessibility-focused redesign of an existing screen (WCAG AA pass) (prototype + polish)
+465,2028-04-14,93,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Accessibility-focused redesign of an existing screen (WCAG AA pass) (write-up + publish)
+466,2028-04-17,94,4 - Case Studies,case-study-day1-research,"Case study start: Design system starter kit: typography, color, spacing, 10 core components"
+467,2028-04-18,94,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Design system starter kit: typography, color, spacing, 10 core components (wireframes + flows)"
+468,2028-04-19,94,4 - Case Studies,case-study-day3-hifi,"Case study continue: Design system starter kit: typography, color, spacing, 10 core components (high-fidelity screens)"
+469,2028-04-20,94,4 - Case Studies,case-study-day4-polish,"Case study continue: Design system starter kit: typography, color, spacing, 10 core components (prototype + polish)"
+470,2028-04-21,94,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Design system starter kit: typography, color, spacing, 10 core components (write-up + publish)"
+471,2028-04-24,95,4 - Case Studies,case-study-day1-research,Case study start: End-to-end checkout flow redesign with A/B test rationale
+472,2028-04-25,95,4 - Case Studies,case-study-day2-wireframe,Case study continue: End-to-end checkout flow redesign with A/B test rationale (wireframes + flows)
+473,2028-04-26,95,4 - Case Studies,case-study-day3-hifi,Case study continue: End-to-end checkout flow redesign with A/B test rationale (high-fidelity screens)
+474,2028-04-27,95,4 - Case Studies,case-study-day4-polish,Case study continue: End-to-end checkout flow redesign with A/B test rationale (prototype + polish)
+475,2028-04-28,95,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: End-to-end checkout flow redesign with A/B test rationale (write-up + publish)
+476,2028-05-01,96,4 - Case Studies,case-study-day1-research,Case study start: Mobile-to-desktop responsive redesign of a real product
+477,2028-05-02,96,4 - Case Studies,case-study-day2-wireframe,Case study continue: Mobile-to-desktop responsive redesign of a real product (wireframes + flows)
+478,2028-05-03,96,4 - Case Studies,case-study-day3-hifi,Case study continue: Mobile-to-desktop responsive redesign of a real product (high-fidelity screens)
+479,2028-05-04,96,4 - Case Studies,case-study-day4-polish,Case study continue: Mobile-to-desktop responsive redesign of a real product (prototype + polish)
+480,2028-05-05,96,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Mobile-to-desktop responsive redesign of a real product (write-up + publish)
+481,2028-05-08,97,4 - Case Studies,case-study-day1-research,Case study start: Dark mode + light mode full theming case study
+482,2028-05-09,97,4 - Case Studies,case-study-day2-wireframe,Case study continue: Dark mode + light mode full theming case study (wireframes + flows)
+483,2028-05-10,97,4 - Case Studies,case-study-day3-hifi,Case study continue: Dark mode + light mode full theming case study (high-fidelity screens)
+484,2028-05-11,97,4 - Case Studies,case-study-day4-polish,Case study continue: Dark mode + light mode full theming case study (prototype + polish)
+485,2028-05-12,97,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Dark mode + light mode full theming case study (write-up + publish)
+486,2028-05-15,98,4 - Case Studies,case-study-day1-research,Case study start: Data-heavy dashboard redesign with a clear information hierarchy
+487,2028-05-16,98,4 - Case Studies,case-study-day2-wireframe,Case study continue: Data-heavy dashboard redesign with a clear information hierarchy (wireframes + flows)
+488,2028-05-17,98,4 - Case Studies,case-study-day3-hifi,Case study continue: Data-heavy dashboard redesign with a clear information hierarchy (high-fidelity screens)
+489,2028-05-18,98,4 - Case Studies,case-study-day4-polish,Case study continue: Data-heavy dashboard redesign with a clear information hierarchy (prototype + polish)
+490,2028-05-19,98,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Data-heavy dashboard redesign with a clear information hierarchy (write-up + publish)
+491,2028-05-22,99,4 - Case Studies,case-study-day1-research,Case study start: Zero-to-one concept: design an app for a problem in your own campus/city
+492,2028-05-23,99,4 - Case Studies,case-study-day2-wireframe,Case study continue: Zero-to-one concept: design an app for a problem in your own campus/city (wireframes + flows)
+493,2028-05-24,99,4 - Case Studies,case-study-day3-hifi,Case study continue: Zero-to-one concept: design an app for a problem in your own campus/city (high-fidelity screens)
+494,2028-05-25,99,4 - Case Studies,case-study-day4-polish,Case study continue: Zero-to-one concept: design an app for a problem in your own campus/city (prototype + polish)
+495,2028-05-26,99,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Zero-to-one concept: design an app for a problem in your own campus/city (write-up + publish)
+496,2028-05-29,100,4 - Case Studies,case-study-day1-research,"Case study start: Micro-interaction / motion case study (loading, transitions, feedback states)"
+497,2028-05-30,100,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Micro-interaction / motion case study (loading, transitions, feedback states) (wireframes + flows)"
+498,2028-05-31,100,4 - Case Studies,case-study-day3-hifi,"Case study continue: Micro-interaction / motion case study (loading, transitions, feedback states) (high-fidelity screens)"
+499,2028-06-01,100,4 - Case Studies,case-study-day4-polish,"Case study continue: Micro-interaction / motion case study (loading, transitions, feedback states) (prototype + polish)"
+500,2028-06-02,100,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Micro-interaction / motion case study (loading, transitions, feedback states) (write-up + publish)"
+501,2028-06-05,101,4 - Case Studies,case-study-day1-research,Case study start: Design critique + redo: pick a poorly-rated app and fix its top complaint
+502,2028-06-06,101,4 - Case Studies,case-study-day2-wireframe,Case study continue: Design critique + redo: pick a poorly-rated app and fix its top complaint (wireframes + flows)
+503,2028-06-07,101,4 - Case Studies,case-study-day3-hifi,Case study continue: Design critique + redo: pick a poorly-rated app and fix its top complaint (high-fidelity screens)
+504,2028-06-08,101,4 - Case Studies,case-study-day4-polish,Case study continue: Design critique + redo: pick a poorly-rated app and fix its top complaint (prototype + polish)
+505,2028-06-09,101,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: Design critique + redo: pick a poorly-rated app and fix its top complaint (write-up + publish)
+506,2028-06-12,102,4 - Case Studies,case-study-day1-research,"Case study start: Collaborative feature design: comments, sharing, or real-time co-editing"
+507,2028-06-13,102,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Collaborative feature design: comments, sharing, or real-time co-editing (wireframes + flows)"
+508,2028-06-14,102,4 - Case Studies,case-study-day3-hifi,"Case study continue: Collaborative feature design: comments, sharing, or real-time co-editing (high-fidelity screens)"
+509,2028-06-15,102,4 - Case Studies,case-study-day4-polish,"Case study continue: Collaborative feature design: comments, sharing, or real-time co-editing (prototype + polish)"
+510,2028-06-16,102,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Collaborative feature design: comments, sharing, or real-time co-editing (write-up + publish)"
+511,2028-06-19,103,4 - Case Studies,case-study-day1-research,Case study start: AI-feature integration case study (e.g. add an AI assistant to an existing app)
+512,2028-06-20,103,4 - Case Studies,case-study-day2-wireframe,Case study continue: AI-feature integration case study (e.g. add an AI assistant to an existing app) (wireframes + flows)
+513,2028-06-21,103,4 - Case Studies,case-study-day3-hifi,Case study continue: AI-feature integration case study (e.g. add an AI assistant to an existing app) (high-fidelity screens)
+514,2028-06-22,103,4 - Case Studies,case-study-day4-polish,Case study continue: AI-feature integration case study (e.g. add an AI assistant to an existing app) (prototype + polish)
+515,2028-06-23,103,4 - Case Studies,case-study-day5-writeup,Case study wrap-up: AI-feature integration case study (e.g. add an AI assistant to an existing app) (write-up + publish)
+516,2028-06-26,104,4 - Case Studies,case-study-day1-research,"Case study start: Capstone: your strongest, fully-polished, presentation-ready case study"
+517,2028-06-27,104,4 - Case Studies,case-study-day2-wireframe,"Case study continue: Capstone: your strongest, fully-polished, presentation-ready case study (wireframes + flows)"
+518,2028-06-28,104,4 - Case Studies,case-study-day3-hifi,"Case study continue: Capstone: your strongest, fully-polished, presentation-ready case study (high-fidelity screens)"
+519,2028-06-29,104,4 - Case Studies,case-study-day4-polish,"Case study continue: Capstone: your strongest, fully-polished, presentation-ready case study (prototype + polish)"
+520,2028-06-30,104,4 - Case Studies,case-study-day5-writeup,"Case study wrap-up: Capstone: your strongest, fully-polished, presentation-ready case study (write-up + publish)"
