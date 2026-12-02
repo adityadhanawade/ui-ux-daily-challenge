@@ -100,6 +100,5 @@ profile as you go, and link back to this repo from your Behance bio for "see the
 
 ## Resume / LinkedIn line
 
-> Designed 500+ UI screens across a self-directed 2-year daily practice program
-> (Aug 2026–Jul 2028), covering UX fundamentals, design systems, and end-to-end app
-> redesigns — full log and case studies at github.com/adityadhanawade/ui-ux-daily-challenge
+> Run a self-directed UI/UX daily practice program (Aug 2026 to present): 107 screens logged so far,
+> built in Figma with AI assistance. Full log at github.com/adityadhanawade/ui-ux-daily-challenge
