@@ -15,8 +15,8 @@ consistency, and the work itself is a real body of work.
 
 ## Why this exists
 
-A certificate says "I took a course." This says "here are 500+ real design decisions,
-made consistently over two years, that you can open and judge yourself." It's built to
+A certificate says "I took a course." This log shows the work itself: dated screens you can
+open and judge, 107 so far, toward a two-year goal of 520.
 be linked directly from a resume, LinkedIn, and GitHub profile README.
 
 ## Structure
