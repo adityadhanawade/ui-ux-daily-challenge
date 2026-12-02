@@ -17,7 +17,7 @@ consistency, and the work itself is a real body of work.
 
 A certificate says "I took a course." This log shows the work itself: dated screens you can
 open and judge, 107 so far, toward a two-year goal of 520.
-be linked directly from a resume, LinkedIn, and GitHub profile README.
+It's built to be linked directly from a resume, LinkedIn, and GitHub profile README.
 
 ## Structure
 
